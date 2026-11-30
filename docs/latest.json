@@ -1,18 +1,18 @@
 {
  "info": {
-  "session": "noon",
+  "session": "close",
   "date": "2026-11-30",
-  "generated": "2026-11-30 12:54",
+  "generated": "2026-11-30 17:12",
   "demo": false,
   "problems": []
  },
  "temp": {
-  "score": 39,
-  "label": "偏冷",
-  "hint": "情绪偏弱，耐心等超卖，右侧信号要求更高",
-  "cap": 60,
-  "above20": 43,
-  "avg_rsi": 48.1,
+  "score": 40,
+  "label": "中性",
+  "hint": "无明显偏向，按信号逐只对待",
+  "cap": 50,
+  "above20": 47,
+  "avg_rsi": 49.4,
   "macd_up": 10,
   "oversold": 0,
   "overbought": 0
@@ -27,10 +27,10 @@
    "date": "2026-11-30",
    "listed": "2011-03",
    "bars": 3760,
-   "close": 0.949,
-   "chg": 0.85,
-   "amount_yi": 5.5,
-   "rsi": 53.9,
+   "close": 0.952,
+   "chg": 1.17,
+   "amount_yi": 10.5,
+   "rsi": 55.0,
    "rsi_prev": 50.8,
    "ma_dirs": [
     true,
@@ -40,7 +40,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 0.79,
+   "vol_ratio": 0.84,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -52,32 +52,32 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0092,
-   "dea": -0.0112,
+   "dif": -0.009,
+   "dea": -0.0111,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -11.1,
+   "dd_ath": -10.9,
    "ath_date": "2026-05",
-   "dd_60": -7.1,
+   "dd_60": -6.8,
    "ma_fast": [
-    0.931,
+    0.932,
     0.924,
     0.922
    ],
-   "bias": 1.4,
-   "atr_pct": 1.62,
+   "bias": 1.7,
+   "atr_pct": 1.64,
    "high_vol": true,
-   "vol20": 20.6,
-   "ret_rs": 0.5,
-   "chandelier": 0.915,
+   "vol20": 20.8,
+   "ret_rs": 0.8,
+   "chandelier": 0.914,
    "buy": [],
    "sell": [],
    "watch": [
-    "三线已同步向上 2 天，量比仅 0.79，等放量确认",
+    "三线已同步向上 2 天，量比仅 0.84，等放量确认",
     "MACD 低位金叉初期·第1天"
    ],
    "rs": -1.6,
-   "rs_rank": 10
+   "rs_rank": 11
   },
   {
    "code": "563300",
@@ -88,10 +88,10 @@
    "date": "2026-11-30",
    "listed": "2023-09",
    "bars": 775,
-   "close": 1.211,
-   "chg": 3.06,
-   "amount_yi": 10.4,
-   "rsi": 49.9,
+   "close": 1.213,
+   "chg": 3.23,
+   "amount_yi": 16.3,
+   "rsi": 50.1,
    "rsi_prev": 45.6,
    "ma_dirs": [
     true,
@@ -101,7 +101,7 @@
    "ma_up_days": 1,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.14,
+   "vol_ratio": 1.0,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -113,30 +113,30 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0449,
+   "dif": -0.0447,
    "dea": -0.0486,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -27.5,
+   "dd_ath": -27.4,
    "ath_date": "2026-05",
-   "dd_60": -19.1,
+   "dd_60": -19.0,
    "ma_fast": [
-    1.156,
+    1.157,
     1.134,
-    1.125
+    1.126
    ],
-   "bias": 1.1,
-   "atr_pct": 4.21,
+   "bias": 1.3,
+   "atr_pct": 4.26,
    "high_vol": true,
-   "vol20": 52.1,
-   "ret_rs": -1.5,
-   "chandelier": 1.166,
+   "vol20": 52.2,
+   "ret_rs": -1.3,
+   "chandelier": 1.164,
    "buy": [],
    "sell": [],
    "watch": [
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": -3.6,
+   "rs": -3.7,
    "rs_rank": 14
   },
   {
@@ -148,10 +148,10 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 3.38,
-   "chg": -0.44,
-   "amount_yi": 3.0,
-   "rsi": 47.4,
+   "close": 3.37,
+   "chg": -0.74,
+   "amount_yi": 6.8,
+   "rsi": 46.0,
    "rsi_prev": 49.6,
    "ma_dirs": [
     true,
@@ -161,7 +161,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 1.02,
+   "vol_ratio": 1.31,
    "macd": {
     "pos": "穿越0轴",
     "above": false,
@@ -173,29 +173,29 @@
     "mid_golden": false,
     "momentum": "动能减弱"
    },
-   "dif": -0.0017,
-   "dea": 0.0003,
+   "dif": -0.0025,
+   "dea": 0.0001,
    "pattern": "空头排列",
    "above_year": true,
-   "dd_ath": -4.4,
+   "dd_ath": -4.7,
    "ath_date": "2026-09",
-   "dd_60": -4.4,
+   "dd_60": -4.7,
    "ma_fast": [
-    3.394,
-    3.386,
-    3.393
+    3.391,
+    3.384,
+    3.392
    ],
-   "bias": -0.5,
+   "bias": -0.7,
    "atr_pct": 1.42,
    "high_vol": false,
-   "vol20": 13.3,
-   "ret_rs": -1.7,
+   "vol20": 13.5,
+   "ret_rs": -2.0,
    "chandelier": 3.344,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -3.8,
-   "rs_rank": 15
+   "rs": -4.4,
+   "rs_rank": 17
   },
   {
    "code": "518880",
@@ -208,10 +208,10 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 7.46,
-   "chg": 0.26,
-   "amount_yi": 21.0,
-   "rsi": 37.1,
+   "close": 7.44,
+   "chg": -0.01,
+   "amount_yi": 41.0,
+   "rsi": 36.4,
    "rsi_prev": 36.4,
    "ma_dirs": [
     true,
@@ -221,7 +221,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 0.78,
+   "vol_ratio": 0.86,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -233,29 +233,29 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.2805,
-   "dea": -0.2552,
+   "dif": -0.2821,
+   "dea": -0.2555,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -37.7,
+   "dd_ath": -37.9,
    "ath_date": "2026-01",
-   "dd_60": -19.1,
+   "dd_60": -19.3,
    "ma_fast": [
-    7.39,
-    7.346,
-    7.344
+    7.384,
+    7.342,
+    7.341
    ],
-   "bias": -4.6,
-   "atr_pct": 2.14,
+   "bias": -4.9,
+   "atr_pct": 2.17,
    "high_vol": true,
-   "vol20": 31.6,
-   "ret_rs": -6.1,
-   "chandelier": 7.973,
+   "vol20": 31.5,
+   "ret_rs": -6.3,
+   "chandelier": 7.969,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -8.2,
-   "rs_rank": 24
+   "rs": -8.7,
+   "rs_rank": 26
   },
   {
    "code": "513100",
@@ -269,10 +269,10 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 2.14,
-   "chg": 1.52,
-   "amount_yi": 2.6,
-   "rsi": 46.4,
+   "close": 2.16,
+   "chg": 2.47,
+   "amount_yi": 5.7,
+   "rsi": 48.5,
    "rsi_prev": 42.8,
    "ma_dirs": [
     true,
@@ -282,7 +282,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.16,
+   "vol_ratio": 1.41,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -294,29 +294,29 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0432,
-   "dea": -0.0408,
+   "dif": -0.0417,
+   "dea": -0.0405,
    "pattern": "空头排列",
    "above_year": true,
-   "dd_ath": -17.0,
+   "dd_ath": -16.2,
    "ath_date": "2026-06",
-   "dd_60": -12.3,
+   "dd_60": -11.4,
    "ma_fast": [
-    2.107,
-    2.1,
-    2.089
+    2.114,
+    2.104,
+    2.092
    ],
-   "bias": -0.9,
-   "atr_pct": 2.42,
+   "bias": -0.0,
+   "atr_pct": 2.46,
    "high_vol": true,
-   "vol20": 35.1,
-   "ret_rs": -4.6,
-   "chandelier": 2.118,
+   "vol20": 35.8,
+   "ret_rs": -3.7,
+   "chandelier": 2.113,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -6.7,
-   "rs_rank": 21
+   "rs": -6.1,
+   "rs_rank": 20
   },
   {
    "code": "159995",
@@ -329,7 +329,7 @@
    "bars": 641,
    "close": 0.92,
    "chg": 10.05,
-   "amount_yi": 12.1,
+   "amount_yi": 12.9,
    "rsi": 57.8,
    "rsi_prev": 47.7,
    "ma_dirs": [
@@ -340,7 +340,7 @@
    "ma_up_days": 1,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 3.17,
+   "vol_ratio": 1.9,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -373,7 +373,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 13.0,
+   "rs": 12.7,
    "rs_rank": 1
   },
   {
@@ -385,10 +385,10 @@
    "date": "2026-11-30",
    "listed": "2016-08",
    "bars": 2503,
-   "close": 1.004,
-   "chg": -0.2,
-   "amount_yi": 12.6,
-   "rsi": 53.1,
+   "close": 1.002,
+   "chg": -0.4,
+   "amount_yi": 21.1,
+   "rsi": 52.5,
    "rsi_prev": 53.7,
    "ma_dirs": [
     true,
@@ -398,7 +398,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 1.44,
+   "vol_ratio": 1.35,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -410,30 +410,30 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0097,
-   "dea": -0.0123,
+   "dif": -0.0098,
+   "dea": -0.0124,
    "pattern": "震荡偏强",
    "above_year": false,
-   "dd_ath": -28.1,
+   "dd_ath": -28.3,
    "ath_date": "2024-11",
-   "dd_60": -10.1,
+   "dd_60": -10.3,
    "ma_fast": [
     0.984,
     0.975,
     0.977
    ],
-   "bias": 1.3,
-   "atr_pct": 1.96,
+   "bias": 1.1,
+   "atr_pct": 1.98,
    "high_vol": false,
    "vol20": 26.3,
-   "ret_rs": -0.2,
+   "ret_rs": -0.4,
    "chandelier": 0.968,
    "buy": [],
    "sell": [],
    "watch": [
     "MACD 低位金叉初期·第2天"
    ],
-   "rs": -2.3,
+   "rs": -2.8,
    "rs_rank": 13
   },
   {
@@ -441,14 +441,14 @@
    "name": "通信ETF",
    "cat": "行业",
    "flags": [],
-   "source": "eastmoney",
+   "source": "tencent",
    "date": "2026-11-30",
-   "listed": "2019-09",
-   "bars": 1751,
-   "close": 0.45,
-   "chg": 6.89,
-   "amount_yi": 28.5,
-   "rsi": 53.3,
+   "listed": "2024-04",
+   "bars": 641,
+   "close": 0.46,
+   "chg": 9.26,
+   "amount_yi": 46.2,
+   "rsi": 55.1,
    "rsi_prev": 47.2,
    "ma_dirs": [
     true,
@@ -458,7 +458,7 @@
    "ma_up_days": 3,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.33,
+   "vol_ratio": 1.14,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -470,31 +470,31 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0271,
-   "dea": -0.0383,
+   "dif": -0.0263,
+   "dea": -0.0381,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -52.3,
+   "dd_ath": -51.3,
    "ath_date": "2026-06",
-   "dd_60": -38.2,
+   "dd_60": -36.8,
    "ma_fast": [
-    0.418,
-    0.402,
-    0.393
+    0.421,
+    0.404,
+    0.395
    ],
-   "bias": 11.0,
-   "atr_pct": 6.05,
+   "bias": 13.3,
+   "atr_pct": 6.09,
    "high_vol": false,
-   "vol20": 83.8,
-   "ret_rs": 3.4,
-   "chandelier": 0.39,
+   "vol20": 86.3,
+   "ret_rs": 5.7,
+   "chandelier": 0.388,
    "buy": [],
    "sell": [],
    "watch": [
-    "三线向上且放量，但已偏离 MA20 11.0%、RSI 53，不追高"
+    "三线已同步向上 3 天，量比仅 1.14，等放量确认"
    ],
-   "rs": 1.3,
-   "rs_rank": 5
+   "rs": 3.3,
+   "rs_rank": 3
   },
   {
    "code": "512010",
@@ -507,7 +507,7 @@
    "bars": 641,
    "close": 0.39,
    "chg": 0.52,
-   "amount_yi": 2.1,
+   "amount_yi": 4.0,
    "rsi": 59.5,
    "rsi_prev": 57.9,
    "ma_dirs": [
@@ -518,7 +518,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.17,
+   "vol_ratio": 1.22,
    "macd": {
     "pos": "0轴上方",
     "above": true,
@@ -548,13 +548,39 @@
    "vol20": 21.0,
    "ret_rs": 4.3,
    "chandelier": 0.37,
-   "buy": [],
-   "sell": [],
-   "watch": [
-    "三线已同步向上 2 天，量比仅 1.17，等放量确认"
+   "buy": [
+    {
+     "kind": "right",
+     "grade": 1,
+     "title": "右侧·放量拉升",
+     "why": [
+      "MA3/MA5/MA7 同步向上第 2 天，且 MA3>MA5>MA7",
+      "量比 1.22（温和放量）",
+      "MACD 0轴上方，金叉初期·第1天",
+      "贴近 60 日新高，属于突破形态"
+     ],
+     "days": 1,
+     "cuts": [],
+     "pos": 20.0,
+     "stop": 0.371,
+     "stop_pct": 4.9,
+     "trail": 0.37,
+     "stats": {
+      "n": 26,
+      "win": 57.692307692307686,
+      "avg": 0.56825986428916,
+      "worst": -7.9601990049751326,
+      "fwd": 10
+     },
+     "is_new": true,
+     "twins": [],
+     "fresh": true
+    }
    ],
-   "rs": 2.2,
-   "rs_rank": 3
+   "sell": [],
+   "watch": [],
+   "rs": 1.9,
+   "rs_rank": 5
   },
   {
    "code": "159928",
@@ -565,10 +591,10 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 0.69,
-   "chg": -0.72,
-   "amount_yi": 1.8,
-   "rsi": 48.4,
+   "close": 0.7,
+   "chg": 0.72,
+   "amount_yi": 3.9,
+   "rsi": 55.1,
    "rsi_prev": 51.9,
    "ma_dirs": [
     false,
@@ -578,7 +604,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 4,
    "ma_aligned": false,
-   "vol_ratio": 1.16,
+   "vol_ratio": 1.38,
    "macd": {
     "pos": "0轴上方",
     "above": true,
@@ -586,33 +612,33 @@
     "golden": false,
     "days": 6,
     "stage": "中期",
-    "stronger": false,
+    "stronger": true,
     "mid_golden": false,
-    "momentum": "动能减弱"
+    "momentum": "动能增强"
    },
-   "dif": 0.0053,
-   "dea": 0.0081,
+   "dif": 0.0061,
+   "dea": 0.0082,
    "pattern": "均线缠绕",
    "above_year": false,
-   "dd_ath": -32.8,
+   "dd_ath": -31.8,
    "ath_date": "2024-10",
-   "dd_60": -3.1,
+   "dd_60": -1.7,
    "ma_fast": [
-    0.693,
-    0.697,
-    0.699
+    0.696,
+    0.699,
+    0.7
    ],
-   "bias": -1.6,
-   "atr_pct": 1.77,
+   "bias": -0.3,
+   "atr_pct": 1.75,
    "high_vol": false,
    "vol20": 17.3,
-   "ret_rs": 0.0,
+   "ret_rs": 1.4,
    "chandelier": 0.675,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -2.1,
-   "rs_rank": 12
+   "rs": -1.0,
+   "rs_rank": 10
   },
   {
    "code": "513880",
@@ -626,20 +652,20 @@
    "date": "2026-11-30",
    "listed": "2019-06",
    "bars": 1804,
-   "close": 1.893,
-   "chg": 1.07,
-   "amount_yi": 1.2,
-   "rsi": 44.8,
+   "close": 1.913,
+   "chg": 2.14,
+   "amount_yi": 2.6,
+   "rsi": 47.0,
    "rsi_prev": 42.4,
    "ma_dirs": [
     true,
     true,
-    false
+    true
    ],
-   "ma_up_days": 0,
+   "ma_up_days": 1,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.28,
+   "vol_ratio": 1.54,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -651,30 +677,30 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0561,
-   "dea": -0.0584,
+   "dif": -0.0545,
+   "dea": -0.058,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -21.9,
+   "dd_ath": -21.1,
    "ath_date": "2026-06",
-   "dd_60": -16.2,
+   "dd_60": -15.3,
    "ma_fast": [
-    1.86,
-    1.854,
-    1.841
+    1.867,
+    1.858,
+    1.844
    ],
-   "bias": -1.0,
-   "atr_pct": 2.6,
+   "bias": 0.0,
+   "atr_pct": 2.62,
    "high_vol": false,
-   "vol20": 39.3,
-   "ret_rs": -7.7,
-   "chandelier": 1.94,
+   "vol20": 39.9,
+   "ret_rs": -6.8,
+   "chandelier": 1.938,
    "buy": [],
    "sell": [],
    "watch": [
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": -9.8,
+   "rs": -9.2,
    "rs_rank": 27
   },
   {
@@ -689,10 +715,10 @@
    "date": "2026-11-30",
    "listed": "2014-09",
    "bars": 2970,
-   "close": 1.703,
-   "chg": 0.06,
-   "amount_yi": 0.5,
-   "rsi": 40.5,
+   "close": 1.708,
+   "chg": 0.35,
+   "amount_yi": 1.0,
+   "rsi": 41.5,
    "rsi_prev": 40.3,
    "ma_dirs": [
     true,
@@ -702,7 +728,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 0.81,
+   "vol_ratio": 0.85,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -714,29 +740,29 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0295,
-   "dea": -0.0191,
+   "dif": -0.0291,
+   "dea": -0.019,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -18.0,
+   "dd_ath": -17.8,
    "ath_date": "2026-02",
-   "dd_60": -11.4,
+   "dd_60": -11.2,
    "ma_fast": [
-    1.696,
-    1.688,
-    1.683
+    1.698,
+    1.689,
+    1.684
    ],
-   "bias": -3.7,
-   "atr_pct": 1.76,
+   "bias": -3.5,
+   "atr_pct": 1.77,
    "high_vol": false,
-   "vol20": 28.4,
-   "ret_rs": -4.1,
-   "chandelier": 1.79,
+   "vol20": 28.5,
+   "ret_rs": -3.8,
+   "chandelier": 1.789,
    "buy": [],
    "sell": [],
    "watch": [],
    "rs": -6.2,
-   "rs_rank": 19
+   "rs_rank": 21
   },
   {
    "code": "512660",
@@ -747,10 +773,10 @@
    "date": "2026-11-30",
    "listed": "2016-08",
    "bars": 2503,
-   "close": 0.974,
-   "chg": 2.63,
-   "amount_yi": 3.6,
-   "rsi": 48.9,
+   "close": 0.986,
+   "chg": 3.9,
+   "amount_yi": 5.4,
+   "rsi": 51.0,
    "rsi_prev": 44.1,
    "ma_dirs": [
     true,
@@ -760,7 +786,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 2.28,
+   "vol_ratio": 1.9,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -772,24 +798,24 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0337,
-   "dea": -0.0358,
+   "dif": -0.0327,
+   "dea": -0.0356,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -42.2,
+   "dd_ath": -41.4,
    "ath_date": "2026-01",
-   "dd_60": -18.2,
+   "dd_60": -17.1,
    "ma_fast": [
-    0.935,
-    0.923,
-    0.917
+    0.939,
+    0.926,
+    0.919
    ],
-   "bias": 0.2,
-   "atr_pct": 3.51,
+   "bias": 1.4,
+   "atr_pct": 3.57,
    "high_vol": true,
-   "vol20": 41.5,
-   "ret_rs": -3.0,
-   "chandelier": 0.955,
+   "vol20": 42.8,
+   "ret_rs": -1.8,
+   "chandelier": 0.952,
    "buy": [
     {
      "kind": "right",
@@ -797,7 +823,7 @@
      "title": "右侧·放量拉升",
      "why": [
       "MA3/MA5/MA7 同步向上第 2 天，且 MA3>MA5>MA7",
-      "量比 2.28（明显放量）",
+      "量比 1.90（明显放量）",
       "MACD 0轴下方，金叉初期·第1天"
      ],
      "days": 1,
@@ -805,9 +831,9 @@
       "高波动减半"
      ],
      "pos": 7.0,
-     "stop": 0.906,
-     "stop_pct": 7.0,
-     "trail": 0.955,
+     "stop": 0.916,
+     "stop_pct": 7.1,
+     "trail": 0.952,
      "stats": {
       "n": 127,
       "win": 56.69291338582677,
@@ -819,15 +845,15 @@
      "twins": [
       "沪深300ETF510300(相关0.81)"
      ],
-     "fresh": true
+     "fresh": false
     }
    ],
    "sell": [],
    "watch": [
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": -5.1,
-   "rs_rank": 17
+   "rs": -4.2,
+   "rs_rank": 16
   },
   {
    "code": "512800",
@@ -840,7 +866,7 @@
    "bars": 641,
    "close": 0.9,
    "chg": -1.42,
-   "amount_yi": 8.3,
+   "amount_yi": 16.9,
    "rsi": 51.5,
    "rsi_prev": 58.6,
    "ma_dirs": [
@@ -851,7 +877,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 2,
    "ma_aligned": false,
-   "vol_ratio": 1.28,
+   "vol_ratio": 1.46,
    "macd": {
     "pos": "0轴上方",
     "above": true,
@@ -876,22 +902,22 @@
     0.918
    ],
    "bias": -0.2,
-   "atr_pct": 1.93,
+   "atr_pct": 2.01,
    "high_vol": true,
    "vol20": 15.1,
    "ret_rs": 1.7,
-   "chandelier": 0.88,
+   "chandelier": 0.878,
    "buy": [],
    "sell": [
     {
      "grade": 1,
      "title": "高位死叉",
      "why": "涨热后 MACD 0轴上方死叉第 1 天",
-     "fresh": true
+     "fresh": false
     }
    ],
    "watch": [],
-   "rs": -0.4,
+   "rs": -0.7,
    "rs_rank": 9
   },
   {
@@ -903,10 +929,10 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 1.31,
-   "chg": 0.0,
-   "amount_yi": 3.3,
-   "rsi": 41.7,
+   "close": 1.33,
+   "chg": 1.53,
+   "amount_yi": 5.1,
+   "rsi": 44.5,
    "rsi_prev": 41.7,
    "ma_dirs": [
     true,
@@ -916,7 +942,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.14,
+   "vol_ratio": 0.99,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -928,32 +954,32 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0663,
-   "dea": -0.0704,
+   "dif": -0.0647,
+   "dea": -0.0701,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -49.5,
+   "dd_ath": -48.7,
    "ath_date": "2026-01",
-   "dd_60": -30.8,
+   "dd_60": -29.7,
    "ma_fast": [
-    1.284,
-    1.262,
-    1.262
+    1.291,
+    1.266,
+    1.265
    ],
-   "bias": -3.1,
-   "atr_pct": 3.88,
+   "bias": -1.7,
+   "atr_pct": 3.87,
    "high_vol": false,
-   "vol20": 44.5,
-   "ret_rs": -5.4,
-   "chandelier": 1.37,
+   "vol20": 45.0,
+   "ret_rs": -4.0,
+   "chandelier": 1.368,
    "buy": [],
    "sell": [],
    "watch": [
-    "三线已同步向上 2 天，量比仅 1.14，等放量确认",
+    "三线已同步向上 2 天，量比仅 0.99，等放量确认",
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": -7.5,
-   "rs_rank": 23
+   "rs": -6.4,
+   "rs_rank": 22
   },
   {
    "code": "562500",
@@ -964,10 +990,10 @@
    "date": "2026-11-30",
    "listed": "2021-12",
    "bars": 1191,
-   "close": 0.881,
-   "chg": 6.4,
-   "amount_yi": 8.7,
-   "rsi": 56.3,
+   "close": 0.888,
+   "chg": 7.25,
+   "amount_yi": 13.3,
+   "rsi": 57.1,
    "rsi_prev": 49.3,
    "ma_dirs": [
     true,
@@ -977,7 +1003,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.93,
+   "vol_ratio": 1.65,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -989,24 +1015,24 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0137,
-   "dea": -0.0171,
+   "dif": -0.0131,
+   "dea": -0.017,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -28.5,
+   "dd_ath": -28.0,
    "ath_date": "2026-05",
-   "dd_60": -10.0,
+   "dd_60": -9.3,
    "ma_fast": [
-    0.823,
-    0.812,
-    0.806
+    0.825,
+    0.813,
+    0.807
    ],
-   "bias": 5.4,
-   "atr_pct": 4.47,
+   "bias": 6.2,
+   "atr_pct": 4.5,
    "high_vol": true,
-   "vol20": 61.0,
-   "ret_rs": 4.0,
-   "chandelier": 0.791,
+   "vol20": 62.1,
+   "ret_rs": 4.8,
+   "chandelier": 0.789,
    "buy": [
     {
      "kind": "right",
@@ -1014,7 +1040,7 @@
      "title": "右侧·放量拉升",
      "why": [
       "MA3/MA5/MA7 同步向上第 2 天，且 MA3>MA5>MA7",
-      "量比 1.93（明显放量）",
+      "量比 1.65（明显放量）",
       "MACD 0轴下方，金叉初期·第1天"
      ],
      "days": 1,
@@ -1022,9 +1048,9 @@
       "高波动减半"
      ],
      "pos": 6.0,
-     "stop": 0.802,
-     "stop_pct": 8.9,
-     "trail": 0.791,
+     "stop": 0.808,
+     "stop_pct": 9.0,
+     "trail": 0.789,
      "stats": {
       "n": 59,
       "win": 54.23728813559322,
@@ -1033,17 +1059,15 @@
       "fwd": 10
      },
      "is_new": true,
-     "twins": [
-      "人工智能ETF159819(相关0.88)"
-     ],
-     "fresh": true
+     "twins": [],
+     "fresh": false
     }
    ],
    "sell": [],
    "watch": [
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": 1.9,
+   "rs": 2.4,
    "rs_rank": 4
   },
   {
@@ -1058,10 +1082,10 @@
    "date": "2026-11-30",
    "listed": "2019-12",
    "bars": 1693,
-   "close": 2.228,
-   "chg": 1.64,
-   "amount_yi": 2.4,
-   "rsi": 58.7,
+   "close": 2.253,
+   "chg": 2.78,
+   "amount_yi": 5.2,
+   "rsi": 61.2,
    "rsi_prev": 54.5,
    "ma_dirs": [
     true,
@@ -1071,7 +1095,7 @@
    "ma_up_days": 3,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.48,
+   "vol_ratio": 1.75,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1083,24 +1107,24 @@
     "mid_golden": true,
     "momentum": "动能增强"
    },
-   "dif": -0.0074,
-   "dea": -0.0201,
+   "dif": -0.0054,
+   "dea": -0.0197,
    "pattern": "震荡偏强",
    "above_year": true,
-   "dd_ath": -10.0,
+   "dd_ath": -9.0,
    "ath_date": "2026-09",
-   "dd_60": -10.0,
+   "dd_60": -9.0,
    "ma_fast": [
-    2.186,
-    2.167,
-    2.149
+    2.194,
+    2.172,
+    2.153
    ],
-   "bias": 4.0,
-   "atr_pct": 1.73,
+   "bias": 5.1,
+   "atr_pct": 1.77,
    "high_vol": false,
-   "vol20": 23.6,
-   "ret_rs": 2.4,
-   "chandelier": 2.119,
+   "vol20": 24.8,
+   "ret_rs": 3.5,
+   "chandelier": 2.135,
    "buy": [
     {
      "kind": "right",
@@ -1108,15 +1132,15 @@
      "title": "右侧·放量拉升",
      "why": [
       "MA3/MA5/MA7 同步向上第 3 天，且 MA3>MA5>MA7",
-      "量比 1.48（温和放量）",
+      "量比 1.75（明显放量）",
       "MACD 0轴下方，金叉中期·第5天"
      ],
      "days": 2,
      "cuts": [],
      "pos": 20.0,
-     "stop": 2.151,
+     "stop": 2.173,
      "stop_pct": 3.5,
-     "trail": 2.119,
+     "trail": 2.135,
      "stats": {
       "n": 90,
       "win": 53.333333333333336,
@@ -1131,7 +1155,7 @@
    ],
    "sell": [],
    "watch": [],
-   "rs": 0.3,
+   "rs": 1.1,
    "rs_rank": 7
   },
   {
@@ -1146,20 +1170,20 @@
    "date": "2026-11-30",
    "listed": "2021-05",
    "bars": 1339,
-   "close": 0.454,
-   "chg": 0.0,
-   "amount_yi": 25.5,
-   "rsi": 41.3,
+   "close": 0.458,
+   "chg": 0.88,
+   "amount_yi": 41.4,
+   "rsi": 43.3,
    "rsi_prev": 41.3,
    "ma_dirs": [
     true,
     true,
-    false
+    true
    ],
-   "ma_up_days": 0,
+   "ma_up_days": 1,
    "ma_dn_days": 0,
-   "ma_aligned": false,
-   "vol_ratio": 1.09,
+   "ma_aligned": true,
+   "vol_ratio": 0.98,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1171,29 +1195,29 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0178,
-   "dea": -0.017,
+   "dif": -0.0175,
+   "dea": -0.0169,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -56.5,
+   "dd_ath": -56.1,
    "ath_date": "2021-06",
-   "dd_60": -22.1,
+   "dd_60": -21.4,
    "ma_fast": [
-    0.446,
-    0.439,
-    0.439
+    0.447,
+    0.44,
+    0.44
    ],
-   "bias": -3.8,
-   "atr_pct": 3.25,
+   "bias": -3.0,
+   "atr_pct": 3.23,
    "high_vol": true,
-   "vol20": 37.4,
-   "ret_rs": -5.2,
+   "vol20": 37.6,
+   "ret_rs": -4.4,
    "chandelier": 0.477,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -7.3,
-   "rs_rank": 22
+   "rs": -6.8,
+   "rs_rank": 23
   },
   {
    "code": "515790",
@@ -1204,10 +1228,10 @@
    "date": "2026-11-30",
    "listed": "2020-12",
    "bars": 1441,
-   "close": 0.669,
-   "chg": 1.21,
-   "amount_yi": 1.2,
-   "rsi": 45.1,
+   "close": 0.678,
+   "chg": 2.57,
+   "amount_yi": 2.2,
+   "rsi": 47.7,
    "rsi_prev": 42.7,
    "ma_dirs": [
     true,
@@ -1217,36 +1241,36 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.24,
+   "vol_ratio": 1.29,
    "macd": {
     "pos": "0轴下方",
     "above": false,
-    "cross": "死叉中期·第10天",
-    "golden": false,
-    "days": 10,
-    "stage": "中期",
+    "cross": "金叉初期·第1天",
+    "golden": true,
+    "days": 1,
+    "stage": "初期",
     "stronger": true,
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0242,
-   "dea": -0.0241,
+   "dif": -0.0235,
+   "dea": -0.024,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -65.2,
+   "dd_ath": -64.8,
    "ath_date": "2021-08",
-   "dd_60": -20.1,
+   "dd_60": -19.0,
    "ma_fast": [
-    0.65,
-    0.643,
-    0.642
+    0.653,
+    0.645,
+    0.643
    ],
-   "bias": -2.3,
-   "atr_pct": 3.53,
+   "bias": -1.1,
+   "atr_pct": 3.6,
    "high_vol": true,
-   "vol20": 41.8,
-   "ret_rs": -2.8,
-   "chandelier": 0.709,
+   "vol20": 42.6,
+   "ret_rs": -1.5,
+   "chandelier": 0.707,
    "buy": [
     {
      "kind": "right",
@@ -1254,17 +1278,17 @@
      "title": "右侧·放量拉升",
      "why": [
       "MA3/MA5/MA7 同步向上第 2 天，且 MA3>MA5>MA7",
-      "量比 1.24（温和放量）",
-      "MACD 0轴下方，死叉中期·第10天"
+      "量比 1.29（温和放量）",
+      "MACD 0轴下方，金叉初期·第1天"
      ],
      "days": 1,
      "cuts": [
       "高波动减半"
      ],
      "pos": 7.0,
-     "stop": 0.622,
-     "stop_pct": 7.1,
-     "trail": 0.709,
+     "stop": 0.629,
+     "stop_pct": 7.2,
+     "trail": 0.707,
      "stats": {
       "n": 52,
       "win": 46.15384615384615,
@@ -1274,15 +1298,17 @@
      },
      "is_new": true,
      "twins": [
-      "沪深300ETF510300(相关0.84)"
+      "沪深300ETF510300(相关0.83)"
      ],
-     "fresh": true
+     "fresh": false
     }
    ],
    "sell": [],
-   "watch": [],
-   "rs": -4.9,
-   "rs_rank": 16
+   "watch": [
+    "MACD 低位金叉初期·第1天"
+   ],
+   "rs": -3.9,
+   "rs_rank": 15
   },
   {
    "code": "515220",
@@ -1293,54 +1319,56 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 1.14,
-   "chg": -1.38,
-   "amount_yi": 2.2,
-   "rsi": 38.1,
+   "close": 1.15,
+   "chg": -0.52,
+   "amount_yi": 4.0,
+   "rsi": 40.2,
    "rsi_prev": 41.5,
    "ma_dirs": [
     true,
-    false,
+    true,
     false
    ],
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 1.0,
+   "vol_ratio": 1.02,
    "macd": {
     "pos": "0轴下方",
     "above": false,
-    "cross": "死叉中期·第8天",
-    "golden": false,
-    "days": 8,
-    "stage": "中期",
+    "cross": "金叉初期·第1天",
+    "golden": true,
+    "days": 1,
+    "stage": "初期",
     "stronger": true,
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0227,
-   "dea": -0.0224,
+   "dif": -0.0219,
+   "dea": -0.0222,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -21.9,
+   "dd_ath": -21.2,
    "ath_date": "2026-06",
-   "dd_60": -18.6,
+   "dd_60": -17.9,
    "ma_fast": [
-    1.151,
-    1.143,
-    1.146
+    1.154,
+    1.145,
+    1.148
    ],
-   "bias": -2.7,
-   "atr_pct": 2.35,
+   "bias": -1.9,
+   "atr_pct": 2.33,
    "high_vol": false,
-   "vol20": 23.7,
-   "ret_rs": -6.6,
+   "vol20": 23.4,
+   "ret_rs": -5.7,
    "chandelier": 1.167,
    "buy": [],
    "sell": [],
-   "watch": [],
-   "rs": -8.7,
-   "rs_rank": 26
+   "watch": [
+    "MACD 低位金叉初期·第1天"
+   ],
+   "rs": -8.1,
+   "rs_rank": 24
   },
   {
    "code": "510300",
@@ -1351,10 +1379,10 @@
    "date": "2026-11-30",
    "listed": "2012-05",
    "bars": 3526,
-   "close": 4.17,
-   "chg": 0.19,
-   "amount_yi": 58.8,
-   "rsi": 54.8,
+   "close": 4.183,
+   "chg": 0.5,
+   "amount_yi": 132.2,
+   "rsi": 55.9,
    "rsi_prev": 54.1,
    "ma_dirs": [
     true,
@@ -1364,7 +1392,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.47,
+   "vol_ratio": 1.84,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1376,24 +1404,24 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0444,
-   "dea": -0.0642,
+   "dif": -0.0433,
+   "dea": -0.064,
    "pattern": "震荡偏强",
    "above_year": false,
-   "dd_ath": -24.4,
+   "dd_ath": -24.1,
    "ath_date": "2021-02",
-   "dd_60": -11.4,
+   "dd_60": -11.1,
    "ma_fast": [
-    4.097,
-    4.059,
-    4.048
+    4.101,
+    4.061,
+    4.05
    ],
-   "bias": 2.0,
-   "atr_pct": 1.76,
+   "bias": 2.3,
+   "atr_pct": 1.79,
    "high_vol": true,
    "vol20": 22.1,
-   "ret_rs": 2.1,
-   "chandelier": 3.996,
+   "ret_rs": 2.4,
+   "chandelier": 3.991,
    "buy": [
     {
      "kind": "right",
@@ -1401,7 +1429,7 @@
      "title": "右侧·放量拉升",
      "why": [
       "MA3/MA5/MA7 同步向上第 2 天，且 MA3>MA5>MA7",
-      "量比 1.47（温和放量）",
+      "量比 1.84（明显放量）",
       "MACD 0轴下方，金叉初期·第2天"
      ],
      "days": 1,
@@ -1409,9 +1437,9 @@
       "高波动减半"
      ],
      "pos": 10.0,
-     "stop": 4.024,
-     "stop_pct": 3.5,
-     "trail": 3.996,
+     "stop": 4.033,
+     "stop_pct": 3.6,
+     "trail": 3.991,
      "stats": {
       "n": 152,
       "win": 59.86842105263158,
@@ -1422,10 +1450,9 @@
      "is_new": true,
      "twins": [
       "军工ETF512660(相关0.81)",
-      "光伏ETF515790(相关0.84)",
-      "人工智能ETF159819(相关0.82)"
+      "光伏ETF515790(相关0.83)"
      ],
-     "fresh": true
+     "fresh": false
     }
    ],
    "sell": [],
@@ -1447,10 +1474,10 @@
    "date": "2026-11-30",
    "listed": "2024-04",
    "bars": 641,
-   "close": 2.54,
-   "chg": -0.12,
-   "amount_yi": 1.1,
-   "rsi": 44.9,
+   "close": 2.56,
+   "chg": 0.67,
+   "amount_yi": 2.8,
+   "rsi": 47.3,
    "rsi_prev": 45.3,
    "ma_dirs": [
     true,
@@ -1460,7 +1487,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 0.55,
+   "vol_ratio": 0.77,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1472,29 +1499,29 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0386,
-   "dea": -0.0352,
+   "dif": -0.037,
+   "dea": -0.0349,
    "pattern": "空头排列",
    "above_year": true,
-   "dd_ath": -8.6,
+   "dd_ath": -7.8,
    "ath_date": "2026-08",
-   "dd_60": -8.0,
+   "dd_60": -7.3,
    "ma_fast": [
-    2.524,
-    2.515,
-    2.501
+    2.531,
+    2.519,
+    2.504
    ],
-   "bias": -1.3,
-   "atr_pct": 1.93,
+   "bias": -0.6,
+   "atr_pct": 1.91,
    "high_vol": true,
-   "vol20": 26.9,
-   "ret_rs": -4.3,
+   "vol20": 27.1,
+   "ret_rs": -3.5,
    "chandelier": 2.531,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -6.4,
-   "rs_rank": 20
+   "rs": -5.9,
+   "rs_rank": 19
   },
   {
    "code": "159980",
@@ -1508,10 +1535,10 @@
    "date": "2026-11-30",
    "listed": "2019-12",
    "bars": 1680,
-   "close": 1.889,
-   "chg": -0.89,
-   "amount_yi": 4.4,
-   "rsi": 36.0,
+   "close": 1.897,
+   "chg": -0.47,
+   "amount_yi": 6.4,
+   "rsi": 36.8,
    "rsi_prev": 37.8,
    "ma_dirs": [
     true,
@@ -1521,7 +1548,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 1.07,
+   "vol_ratio": 0.87,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1533,28 +1560,28 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0636,
-   "dea": -0.0563,
+   "dif": -0.0629,
+   "dea": -0.0562,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -18.3,
+   "dd_ath": -17.9,
    "ath_date": "2026-01",
-   "dd_60": -14.9,
+   "dd_60": -14.5,
    "ma_fast": [
-    1.875,
-    1.861,
-    1.868
+    1.877,
+    1.863,
+    1.869
    ],
-   "bias": -4.1,
+   "bias": -3.7,
    "atr_pct": 2.11,
    "high_vol": false,
    "vol20": 27.2,
-   "ret_rs": -9.8,
+   "ret_rs": -9.4,
    "chandelier": 1.995,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -11.9,
+   "rs": -11.8,
    "rs_rank": 30
   },
   {
@@ -1569,10 +1596,10 @@
    "date": "2026-11-30",
    "listed": "2020-01",
    "bars": 1663,
-   "close": 1.778,
-   "chg": 0.68,
-   "amount_yi": 3.7,
-   "rsi": 50.3,
+   "close": 1.789,
+   "chg": 1.3,
+   "amount_yi": 6.2,
+   "rsi": 51.7,
    "rsi_prev": 48.7,
    "ma_dirs": [
     true,
@@ -1582,7 +1609,7 @@
    "ma_up_days": 3,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 0.93,
+   "vol_ratio": 0.88,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1594,31 +1621,31 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0175,
-   "dea": -0.0192,
+   "dif": -0.0166,
+   "dea": -0.019,
    "pattern": "空头排列",
    "above_year": true,
-   "dd_ath": -23.1,
+   "dd_ath": -22.6,
    "ath_date": "2021-10",
-   "dd_60": -10.1,
+   "dd_60": -9.5,
    "ma_fast": [
-    1.774,
-    1.753,
-    1.742
+    1.778,
+    1.755,
+    1.744
    ],
-   "bias": 0.6,
-   "atr_pct": 2.46,
+   "bias": 1.2,
+   "atr_pct": 2.48,
    "high_vol": false,
-   "vol20": 34.8,
-   "ret_rs": -8.4,
-   "chandelier": 1.846,
+   "vol20": 35.1,
+   "ret_rs": -7.8,
+   "chandelier": 1.844,
    "buy": [],
    "sell": [],
    "watch": [
-    "三线已同步向上 3 天，量比仅 0.93，等放量确认",
+    "三线已同步向上 3 天，量比仅 0.88，等放量确认",
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": -10.5,
+   "rs": -10.2,
    "rs_rank": 28
   },
   {
@@ -1632,7 +1659,7 @@
    "bars": 641,
    "close": 1.05,
    "chg": 1.84,
-   "amount_yi": 0.7,
+   "amount_yi": 1.1,
    "rsi": 41.8,
    "rsi_prev": 37.2,
    "ma_dirs": [
@@ -1643,7 +1670,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 1.04,
+   "vol_ratio": 0.89,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1676,7 +1703,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -8.2,
+   "rs": -8.5,
    "rs_rank": 25
   },
   {
@@ -1688,10 +1715,10 @@
    "date": "2026-11-30",
    "listed": "2021-03",
    "bars": 1394,
-   "close": 0.647,
-   "chg": 0.47,
-   "amount_yi": 1.4,
-   "rsi": 42.7,
+   "close": 0.653,
+   "chg": 1.4,
+   "amount_yi": 2.7,
+   "rsi": 45.0,
    "rsi_prev": 41.5,
    "ma_dirs": [
     true,
@@ -1701,7 +1728,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 0.93,
+   "vol_ratio": 1.01,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1713,30 +1740,30 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0198,
-   "dea": -0.0199,
+   "dif": -0.0193,
+   "dea": -0.0198,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -47.6,
+   "dd_ath": -47.1,
    "ath_date": "2021-09",
-   "dd_60": -23.0,
+   "dd_60": -22.3,
    "ma_fast": [
-    0.635,
-    0.631,
-    0.632
+    0.637,
+    0.632,
+    0.633
    ],
-   "bias": -2.4,
-   "atr_pct": 2.97,
+   "bias": -1.5,
+   "atr_pct": 3.03,
    "high_vol": false,
-   "vol20": 30.3,
-   "ret_rs": -4.0,
-   "chandelier": 0.666,
+   "vol20": 30.7,
+   "ret_rs": -3.1,
+   "chandelier": 0.665,
    "buy": [],
    "sell": [],
    "watch": [
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": -6.1,
+   "rs": -5.5,
    "rs_rank": 18
   },
   {
@@ -1748,10 +1775,10 @@
    "date": "2026-11-30",
    "listed": "2021-03",
    "bars": 1392,
-   "close": 0.943,
-   "chg": 2.17,
-   "amount_yi": 3.9,
-   "rsi": 45.5,
+   "close": 0.949,
+   "chg": 2.82,
+   "amount_yi": 5.9,
+   "rsi": 46.4,
    "rsi_prev": 42.3,
    "ma_dirs": [
     true,
@@ -1761,7 +1788,7 @@
    "ma_up_days": 1,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.42,
+   "vol_ratio": 1.2,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1773,28 +1800,28 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0365,
-   "dea": -0.0315,
+   "dif": -0.0361,
+   "dea": -0.0314,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -46.4,
+   "dd_ath": -46.0,
    "ath_date": "2026-01",
-   "dd_60": -19.0,
+   "dd_60": -18.5,
    "ma_fast": [
-    0.912,
-    0.903,
-    0.901
+    0.914,
+    0.905,
+    0.902
    ],
-   "bias": -4.1,
-   "atr_pct": 4.32,
+   "bias": -3.5,
+   "atr_pct": 4.35,
    "high_vol": true,
-   "vol20": 46.7,
-   "ret_rs": -9.1,
-   "chandelier": 0.99,
+   "vol20": 47.2,
+   "ret_rs": -8.5,
+   "chandelier": 0.988,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -11.2,
+   "rs": -10.9,
    "rs_rank": 29
   },
   {
@@ -1808,7 +1835,7 @@
    "bars": 1185,
    "close": 1.028,
    "chg": -0.48,
-   "amount_yi": 1.5,
+   "amount_yi": 2.8,
    "rsi": 46.6,
    "rsi_prev": 49.3,
    "ma_dirs": [
@@ -1819,7 +1846,7 @@
    "ma_up_days": 0,
    "ma_dn_days": 0,
    "ma_aligned": false,
-   "vol_ratio": 0.95,
+   "vol_ratio": 1.0,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1852,8 +1879,8 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -1.8,
-   "rs_rank": 11
+   "rs": -2.1,
+   "rs_rank": 12
   },
   {
    "code": "513120",
@@ -1867,10 +1894,10 @@
    "date": "2026-11-30",
    "listed": "2022-07",
    "bars": 1064,
-   "close": 1.188,
-   "chg": 1.02,
-   "amount_yi": 41.7,
-   "rsi": 50.9,
+   "close": 1.2,
+   "chg": 2.04,
+   "amount_yi": 71.0,
+   "rsi": 52.5,
    "rsi_prev": 49.3,
    "ma_dirs": [
     true,
@@ -1880,7 +1907,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 1.0,
+   "vol_ratio": 0.94,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1892,31 +1919,31 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0252,
-   "dea": -0.0271,
+   "dif": -0.0242,
+   "dea": -0.0269,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -27.1,
+   "dd_ath": -26.3,
    "ath_date": "2025-09",
-   "dd_60": -14.7,
+   "dd_60": -13.9,
    "ma_fast": [
-    1.158,
-    1.134,
-    1.125
+    1.162,
+    1.137,
+    1.127
    ],
-   "bias": 0.6,
-   "atr_pct": 3.83,
-   "high_vol": false,
-   "vol20": 53.1,
-   "ret_rs": 2.9,
-   "chandelier": 1.159,
+   "bias": 1.6,
+   "atr_pct": 3.87,
+   "high_vol": true,
+   "vol20": 53.4,
+   "ret_rs": 3.9,
+   "chandelier": 1.156,
    "buy": [],
    "sell": [],
    "watch": [
-    "三线已同步向上 2 天，量比仅 1.00，等放量确认",
+    "三线已同步向上 2 天，量比仅 0.94，等放量确认",
     "MACD 低位金叉初期·第1天"
    ],
-   "rs": 0.8,
+   "rs": 1.5,
    "rs_rank": 6
   },
   {
@@ -1928,10 +1955,10 @@
    "date": "2026-11-30",
    "listed": "2020-09",
    "bars": 1497,
-   "close": 1.438,
-   "chg": 6.44,
-   "amount_yi": 5.3,
-   "rsi": 55.7,
+   "close": 1.45,
+   "chg": 7.33,
+   "amount_yi": 7.7,
+   "rsi": 56.5,
    "rsi_prev": 48.3,
    "ma_dirs": [
     true,
@@ -1941,7 +1968,7 @@
    "ma_up_days": 2,
    "ma_dn_days": 0,
    "ma_aligned": true,
-   "vol_ratio": 2.28,
+   "vol_ratio": 1.83,
    "macd": {
     "pos": "0轴下方",
     "above": false,
@@ -1953,60 +1980,31 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.044,
-   "dea": -0.059,
+   "dif": -0.043,
+   "dea": -0.0588,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -36.5,
+   "dd_ath": -36.0,
    "ath_date": "2026-07",
-   "dd_60": -22.1,
+   "dd_60": -21.4,
    "ma_fast": [
-    1.339,
-    1.306,
-    1.292
+    1.343,
+    1.308,
+    1.293
    ],
-   "bias": 7.3,
-   "atr_pct": 4.56,
-   "high_vol": false,
-   "vol20": 64.4,
-   "ret_rs": 5.9,
-   "chandelier": 1.294,
-   "buy": [
-    {
-     "kind": "right",
-     "grade": 1,
-     "title": "右侧·放量拉升",
-     "why": [
-      "MA3/MA5/MA7 同步向上第 2 天，且 MA3>MA5>MA7",
-      "量比 2.28（明显放量）",
-      "MACD 0轴下方，金叉初期·第2天"
-     ],
-     "days": 1,
-     "cuts": [],
-     "pos": 11.0,
-     "stop": 1.307,
-     "stop_pct": 9.1,
-     "trail": 1.294,
-     "stats": {
-      "n": 62,
-      "win": 54.83870967741935,
-      "avg": 1.2960877007831297,
-      "worst": -17.136539524599215,
-      "fwd": 10
-     },
-     "is_new": true,
-     "twins": [
-      "机器人ETF562500(相关0.88)",
-      "沪深300ETF510300(相关0.82)"
-     ],
-     "fresh": true
-    }
-   ],
+   "bias": 8.1,
+   "atr_pct": 4.62,
+   "high_vol": true,
+   "vol20": 65.4,
+   "ret_rs": 6.8,
+   "chandelier": 1.29,
+   "buy": [],
    "sell": [],
    "watch": [
+    "三线向上且放量，但已偏离 MA20 8.1%、RSI 57，不追高",
     "MACD 低位金叉初期·第2天"
    ],
-   "rs": 3.8,
+   "rs": 4.4,
    "rs_rank": 2
   }
  ]
