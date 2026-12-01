@@ -1,7 +1,7 @@
 {
  "start": "2026-11-17",
  "cash0": 100000,
- "cash": 46.533906835007656,
+ "cash": 6.581103685010021,
  "positions": {
   "510880": {
    "shares": 4700,
@@ -13,15 +13,15 @@
     "dc"
    ],
    "trail": false,
-   "last_px": 3.37,
+   "last_px": 3.41,
    "hh": 3.446,
    "kind": "right",
    "grade": 1,
    "stop": 3.309696628541546,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
-   "day_pnl": -117.5,
-   "float_pnl": -233.75
+   "day_pnl": 173.9,
+   "float_pnl": -45.75
   },
   "512400": {
    "shares": 5600,
@@ -38,7 +38,7 @@
    "stop": null,
    "title": "左侧·RSI破30",
    "last_add": 1.324662,
-   "day_pnl": 112.0,
+   "day_pnl": 22.4,
    "float_pnl": 27.67
   },
   "159980": {
@@ -49,35 +49,15 @@
    "entry": "2026-11-18",
    "took": [],
    "trail": false,
-   "last_px": 1.897,
+   "last_px": 1.881,
    "hh": 2.008,
    "kind": "left",
    "grade": 2,
    "stop": null,
    "title": "左侧·RSI破20",
    "last_add": 1.8659325,
-   "day_pnl": -71.1,
-   "float_pnl": -255.19
-  },
-  "512660": {
-   "shares": 3900,
-   "cost": 3672.8364704849996,
-   "invested": 3672.8364704849996,
-   "realized": 0.0,
-   "entry": "2026-11-19",
-   "took": [
-    "tp1"
-   ],
-   "trail": true,
-   "last_px": 0.986,
-   "hh": 0.988,
-   "kind": "left",
-   "grade": 1,
-   "stop": 0.9417529411499999,
-   "title": "左侧·RSI破30",
-   "last_add": 0.9414704999999999,
-   "day_pnl": 144.3,
-   "float_pnl": 172.56
+   "day_pnl": -126.4,
+   "float_pnl": -381.59
   },
   "518880": {
    "shares": 1000,
@@ -87,52 +67,27 @@
    "entry": "2026-11-20",
    "took": [],
    "trail": false,
-   "last_px": 7.44,
+   "last_px": 7.384,
    "hh": 7.51,
    "kind": "left",
    "grade": 1,
    "stop": null,
    "title": "左侧·RSI破30",
    "last_add": 7.327661999999999,
-   "day_pnl": -1.0,
-   "float_pnl": 110.14
-  },
-  "563300": {
-   "shares": 3500,
-   "cost": 3712.9685565,
-   "invested": 3712.9685565,
-   "realized": 0.0,
-   "entry": "2026-11-23",
-   "took": [
-    "tp1"
-   ],
-   "trail": true,
-   "last_px": 1.213,
-   "hh": 1.221,
-   "kind": "left",
-   "grade": 1,
-   "stop": 1.066093319567162,
-   "title": "左侧·RSI破30",
-   "last_add": 1.06053,
-   "today_buy": [
-    "2026-11-23",
-    3500,
-    3712.9700000000003
-   ],
-   "day_pnl": 133.0,
-   "float_pnl": 532.53
+   "day_pnl": -58.0,
+   "float_pnl": 54.14
   },
   "513880": {
-   "shares": 4100,
-   "cost": 7307.942775314999,
+   "shares": 2100,
+   "cost": 3743.0926410149996,
    "invested": 7307.942775314999,
-   "realized": 0.0,
+   "realized": 238.10563660000025,
    "entry": "2026-11-23",
    "took": [
     "tp1"
    ],
    "trail": true,
-   "last_px": 1.913,
+   "last_px": 1.912,
    "hh": 1.917,
    "kind": "left",
    "grade": 1,
@@ -144,8 +99,8 @@
     4100,
     7307.94
    ],
-   "day_pnl": 164.0,
-   "float_pnl": 535.36
+   "day_pnl": -2.1,
+   "float_pnl": 272.11
   },
   "513180": {
    "shares": 8500,
@@ -155,7 +110,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.458,
+   "last_px": 0.446,
    "hh": 0.46,
    "kind": "left",
    "grade": 1,
@@ -167,8 +122,8 @@
     8500,
     3674.94
    ],
-   "day_pnl": 34.0,
-   "float_pnl": 218.06
+   "day_pnl": -102.0,
+   "float_pnl": 116.06
   },
   "515790": {
    "shares": 11800,
@@ -178,7 +133,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.678,
+   "last_px": 0.666,
    "hh": 0.68,
    "kind": "left",
    "grade": 1,
@@ -190,8 +145,8 @@
     11800,
     7428.139999999999
    ],
-   "day_pnl": 200.6,
-   "float_pnl": 572.26
+   "day_pnl": -141.6,
+   "float_pnl": 430.66
   },
   "159870": {
    "shares": 11700,
@@ -201,7 +156,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.653,
+   "last_px": 0.656,
    "hh": 0.655,
    "kind": "left",
    "grade": 1,
@@ -213,8 +168,8 @@
     11700,
     7376.9
    ],
-   "day_pnl": 105.3,
-   "float_pnl": 263.2
+   "day_pnl": 35.1,
+   "float_pnl": 298.3
   },
   "159869": {
    "shares": 1200,
@@ -224,7 +179,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.949,
+   "last_px": 0.924,
    "hh": 0.951,
    "kind": "left",
    "grade": 1,
@@ -236,8 +191,8 @@
     1200,
     1035.23
    ],
-   "day_pnl": 31.2,
-   "float_pnl": 103.57
+   "day_pnl": -30.0,
+   "float_pnl": 73.57
   },
   "510300": {
    "shares": 900,
@@ -249,7 +204,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 4.183,
+   "last_px": 4.158,
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
@@ -261,8 +216,8 @@
     7182.3423564899995
    ],
    "last_add": 3.9889935,
-   "day_pnl": 18.9,
-   "float_pnl": 173.53
+   "day_pnl": -22.5,
+   "float_pnl": 151.03
   },
   "159985": {
    "shares": 7800,
@@ -272,7 +227,7 @@
    "entry": "2026-11-30",
    "took": [],
    "trail": false,
-   "last_px": 2.253,
+   "last_px": 2.243,
    "hh": 2.255,
    "kind": "right",
    "grade": 1,
@@ -284,47 +239,34 @@
     17212.76177985
    ],
    "last_add": 2.2061025,
-   "day_pnl": 360.64,
-   "float_pnl": 360.64
+   "day_pnl": -78.0,
+   "float_pnl": 282.64
+  },
+  "512010": {
+   "shares": 30400,
+   "cost": 11865.4865784,
+   "invested": 11865.4865784,
+   "realized": 0.0,
+   "entry": "2026-12-01",
+   "took": [],
+   "trail": false,
+   "last_px": 0.38,
+   "hh": 0.390195,
+   "kind": "right",
+   "grade": 1,
+   "stop": 0.3709792542970108,
+   "title": "右侧·放量拉升",
+   "today_buy": [
+    "2026-12-01",
+    30400,
+    11865.4865784
+   ],
+   "last_add": 0.390195,
+   "day_pnl": -313.49,
+   "float_pnl": -313.49
   }
  },
- "pending": [
-  {
-   "code": "512660",
-   "side": "sell",
-   "shares": "all",
-   "reason": "反抽到 MA20，先卖一半",
-   "date": "2026-11-30"
-  },
-  {
-   "code": "563300",
-   "side": "sell",
-   "shares": "all",
-   "reason": "反抽到 MA20，先卖一半",
-   "date": "2026-11-30"
-  },
-  {
-   "code": "513880",
-   "side": "sell",
-   "shares": 2000,
-   "reason": "反抽到 MA20，先卖一半",
-   "date": "2026-11-30"
-  },
-  {
-   "code": "512010",
-   "side": "buy",
-   "amount": 11963.43,
-   "prio": 1.5,
-   "date": "2026-11-30",
-   "reason": "右侧·放量拉升，量比 1.22，目标仓位 21%",
-   "meta": {
-    "kind": "right",
-    "grade": 1,
-    "stop": 0.3709792542970108,
-    "title": "右侧·放量拉升"
-   }
-  }
- ],
+ "pending": [],
  "trades": [
   {
    "date": "2026-11-18",
@@ -589,6 +531,54 @@
    "fee": 5.16,
    "pnl": null,
    "reason": "右侧·放量拉升，量比 1.44，目标仓位 29%"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "512660",
+   "name": "军工ETF",
+   "side": "卖出",
+   "px": 0.98,
+   "shares": 3900,
+   "amount": 3820.09,
+   "fee": 1.15,
+   "pnl": 146.11,
+   "reason": "反抽到 MA20，先卖一半"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "563300",
+   "name": "中证2000ETF",
+   "side": "卖出",
+   "px": 1.201,
+   "shares": 3500,
+   "amount": 4204.9,
+   "fee": 1.26,
+   "pnl": 490.67,
+   "reason": "反抽到 MA20，先卖一半"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "513880",
+   "name": "日经225ETF",
+   "side": "卖出",
+   "px": 1.902,
+   "shares": 2000,
+   "amount": 3804.1,
+   "fee": 1.14,
+   "pnl": 238.11,
+   "reason": "反抽到 MA20，先卖一半"
+  },
+  {
+   "date": "2026-12-01",
+   "code": "512010",
+   "name": "医药ETF",
+   "side": "买入",
+   "px": 0.39,
+   "shares": 30400,
+   "amount": 11861.93,
+   "fee": 3.56,
+   "pnl": null,
+   "reason": "右侧·放量拉升，量比 1.22，目标仓位 21%"
   }
  ],
  "closed": [
@@ -627,6 +617,30 @@
    "days": 1,
    "pnl": 299.17,
    "ret": 5.99
+  },
+  {
+   "code": "512660",
+   "name": "军工ETF",
+   "entry": "2026-11-19",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-01",
+   "reason": "反抽到 MA20，先卖一半",
+   "days": 8,
+   "pnl": 146.11,
+   "ret": 3.98
+  },
+  {
+   "code": "563300",
+   "name": "中证2000ETF",
+   "entry": "2026-11-23",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-01",
+   "reason": "反抽到 MA20，先卖一半",
+   "days": 6,
+   "pnl": 490.67,
+   "ret": 13.21
   }
  ],
  "nav": [
@@ -719,6 +733,15 @@
    "bench": 1.03488,
    "ew": 1.01577,
    "intraday": false
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 102964.08,
+   "cash": 6.58,
+   "pos": 100.0,
+   "bench": 1.0287,
+   "ew": 1.00863,
+   "intraday": true
   }
  ],
  "base": {
