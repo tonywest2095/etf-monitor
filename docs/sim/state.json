@@ -13,15 +13,15 @@
     "dc"
    ],
    "trail": false,
-   "last_px": 3.394,
+   "last_px": 3.391,
    "hh": 3.446,
    "kind": "right",
    "grade": 1,
    "stop": 3.309696628541546,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
-   "day_pnl": -37.6,
-   "float_pnl": -120.95
+   "day_pnl": -51.7,
+   "float_pnl": -135.05
   },
   "512400": {
    "shares": 5600,
@@ -31,15 +31,15 @@
    "entry": "2026-11-18",
    "took": [],
    "trail": false,
-   "last_px": 1.328,
+   "last_px": 1.33,
    "hh": 1.35,
    "kind": "left",
    "grade": 1,
    "stop": null,
    "title": "左侧·RSI破30",
    "last_add": 1.324662,
-   "day_pnl": -84.0,
-   "float_pnl": 16.47
+   "day_pnl": -72.8,
+   "float_pnl": 27.67
   },
   "159980": {
    "shares": 7900,
@@ -49,15 +49,15 @@
    "entry": "2026-11-18",
    "took": [],
    "trail": false,
-   "last_px": 1.895,
+   "last_px": 1.912,
    "hh": 2.008,
    "kind": "left",
    "grade": 2,
    "stop": null,
    "title": "左侧·RSI破20",
    "last_add": 1.8659325,
-   "day_pnl": 63.2,
-   "float_pnl": -270.99
+   "day_pnl": 197.5,
+   "float_pnl": -136.69
   },
   "518880": {
    "shares": 1000,
@@ -67,15 +67,15 @@
    "entry": "2026-11-20",
    "took": [],
    "trail": false,
-   "last_px": 7.325,
+   "last_px": 7.348,
    "hh": 7.51,
    "kind": "left",
    "grade": 1,
    "stop": null,
    "title": "左侧·RSI破30",
    "last_add": 7.327661999999999,
-   "day_pnl": -86.0,
-   "float_pnl": -4.86
+   "day_pnl": -63.0,
+   "float_pnl": 18.14
   },
   "513880": {
    "shares": 2100,
@@ -87,11 +87,11 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 1.904,
-   "hh": 1.929,
+   "last_px": 1.902,
+   "hh": 1.943,
    "kind": "left",
    "grade": 1,
-   "stop": 1.7826934229419427,
+   "stop": 1.7979296070175181,
    "title": "左侧·RSI破30",
    "last_add": 1.7818904999999998,
    "today_buy": [
@@ -99,8 +99,8 @@
     4100,
     7307.94
    ],
-   "day_pnl": 2.1,
-   "float_pnl": 255.31
+   "day_pnl": -2.1,
+   "float_pnl": 251.11
   },
   "513180": {
    "shares": 8500,
@@ -110,7 +110,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.443,
+   "last_px": 0.442,
    "hh": 0.46,
    "kind": "left",
    "grade": 1,
@@ -122,8 +122,8 @@
     8500,
     3674.94
    ],
-   "day_pnl": -25.5,
-   "float_pnl": 90.56
+   "day_pnl": -34.0,
+   "float_pnl": 82.06
   },
   "515790": {
    "shares": 11800,
@@ -133,7 +133,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.671,
+   "last_px": 0.67,
    "hh": 0.68,
    "kind": "left",
    "grade": 1,
@@ -145,8 +145,8 @@
     11800,
     7428.139999999999
    ],
-   "day_pnl": 82.6,
-   "float_pnl": 489.66
+   "day_pnl": 70.8,
+   "float_pnl": 477.86
   },
   "159870": {
    "shares": 11700,
@@ -156,7 +156,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.651,
+   "last_px": 0.65,
    "hh": 0.66,
    "kind": "left",
    "grade": 1,
@@ -168,8 +168,8 @@
     11700,
     7376.9
    ],
-   "day_pnl": -35.1,
-   "float_pnl": 239.8
+   "day_pnl": -46.8,
+   "float_pnl": 228.1
   },
   "159869": {
    "shares": 1200,
@@ -204,7 +204,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 4.154,
+   "last_px": 4.151,
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
@@ -216,8 +216,8 @@
     7182.3423564899995
    ],
    "last_add": 3.9889935,
-   "day_pnl": -4.5,
-   "float_pnl": 147.43
+   "day_pnl": -7.2,
+   "float_pnl": 144.73
   },
   "159985": {
    "shares": 7800,
@@ -227,11 +227,11 @@
    "entry": "2026-11-30",
    "took": [],
    "trail": false,
-   "last_px": 2.284,
-   "hh": 2.272,
+   "last_px": 2.29,
+   "hh": 2.291,
    "kind": "right",
    "grade": 1,
-   "stop": 2.1511848117673797,
+   "stop": 2.1736716109268523,
    "title": "右侧·放量拉升",
    "today_buy": [
     "2026-11-30",
@@ -239,8 +239,8 @@
     17212.76177985
    ],
    "last_add": 2.2061025,
-   "day_pnl": 101.4,
-   "float_pnl": 602.44
+   "day_pnl": 148.2,
+   "float_pnl": 649.24
   },
   "512010": {
    "shares": 30400,
@@ -745,12 +745,12 @@
   },
   {
    "date": "2026-12-02",
-   "equity": 103207.28,
+   "equity": 103369.58,
    "cash": 6.58,
    "pos": 100.0,
-   "bench": 1.02771,
-   "ew": 1.01303,
-   "intraday": true
+   "bench": 1.02697,
+   "ew": 1.01247,
+   "intraday": false
   }
  ],
  "base": {
@@ -786,5 +786,5 @@
   "159819": 1.308,
   "_bench": 4.042
  },
- "last_decide": "2026-12-01"
+ "last_decide": "2026-12-02"
 }
