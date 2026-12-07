@@ -1,7 +1,7 @@
 {
  "start": "2026-11-17",
  "cash0": 100000,
- "cash": 3811.5352748850105,
+ "cash": 22272.957086315007,
  "positions": {
   "510880": {
    "shares": 4700,
@@ -13,53 +13,15 @@
     "dc"
    ],
    "trail": false,
-   "last_px": 3.37,
+   "last_px": 3.39,
    "hh": 3.446,
    "kind": "right",
    "grade": 1,
    "stop": 3.313293680035625,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
-   "day_pnl": -42.3,
-   "float_pnl": -233.75
-  },
-  "512400": {
-   "shares": 2800,
-   "cost": 3710.1663160800003,
-   "invested": 7420.332632160001,
-   "realized": 94.78785512000013,
-   "entry": "2026-11-18",
-   "took": [
-    "tp1"
-   ],
-   "trail": true,
-   "last_px": 1.29,
-   "hh": 1.36,
-   "kind": "left",
-   "grade": 1,
-   "stop": 1.3250593986,
-   "title": "左侧·RSI破30",
-   "last_add": 1.324662,
-   "day_pnl": -145.6,
-   "float_pnl": -98.17
-  },
-  "159980": {
-   "shares": 7900,
-   "cost": 15241.485724395,
-   "invested": 15241.485724395,
-   "realized": 0.0,
-   "entry": "2026-11-18",
-   "took": [],
-   "trail": false,
-   "last_px": 1.854,
-   "hh": 2.008,
-   "kind": "left",
-   "grade": 2,
-   "stop": null,
-   "title": "左侧·RSI破20",
-   "last_add": 1.8659325,
-   "day_pnl": -481.9,
-   "float_pnl": -594.89
+   "day_pnl": 79.9,
+   "float_pnl": -139.75
   },
   "518880": {
    "shares": 1000,
@@ -69,15 +31,15 @@
    "entry": "2026-11-20",
    "took": [],
    "trail": false,
-   "last_px": 7.43,
+   "last_px": 7.68,
    "hh": 7.63,
    "kind": "left",
    "grade": 1,
    "stop": null,
    "title": "左侧·RSI破30",
    "last_add": 7.327661999999999,
-   "day_pnl": -69.0,
-   "float_pnl": 100.14
+   "day_pnl": 252.0,
+   "float_pnl": 350.14
   },
   "513880": {
    "shares": 2100,
@@ -89,7 +51,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 1.875,
+   "last_px": 1.873,
    "hh": 1.949,
    "kind": "left",
    "grade": 1,
@@ -101,8 +63,8 @@
     4100,
     7307.94
    ],
-   "day_pnl": -126.0,
-   "float_pnl": 194.41
+   "day_pnl": -4.2,
+   "float_pnl": 190.21
   },
   "513180": {
    "shares": 8500,
@@ -112,7 +74,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.431,
+   "last_px": 0.435,
    "hh": 0.46,
    "kind": "left",
    "grade": 1,
@@ -124,8 +86,8 @@
     8500,
     3674.94
    ],
-   "day_pnl": -76.5,
-   "float_pnl": -11.44
+   "day_pnl": 34.0,
+   "float_pnl": 22.56
   },
   "515790": {
    "shares": 11800,
@@ -135,7 +97,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.646,
+   "last_px": 0.643,
    "hh": 0.68,
    "kind": "left",
    "grade": 1,
@@ -147,8 +109,8 @@
     11800,
     7428.139999999999
    ],
-   "day_pnl": -247.8,
-   "float_pnl": 194.66
+   "day_pnl": -35.4,
+   "float_pnl": 159.26
   },
   "159870": {
    "shares": 11700,
@@ -158,7 +120,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.629,
+   "last_px": 0.635,
    "hh": 0.664,
    "kind": "left",
    "grade": 1,
@@ -170,8 +132,8 @@
     11700,
     7376.9
    ],
-   "day_pnl": -315.9,
-   "float_pnl": -17.6
+   "day_pnl": 70.2,
+   "float_pnl": 52.6
   },
   "159869": {
    "shares": 1200,
@@ -181,7 +143,7 @@
    "entry": "2026-11-23",
    "took": [],
    "trail": false,
-   "last_px": 0.89,
+   "last_px": 0.895,
    "hh": 0.951,
    "kind": "left",
    "grade": 1,
@@ -193,8 +155,8 @@
     1200,
     1035.23
    ],
-   "day_pnl": -42.0,
-   "float_pnl": 32.77
+   "day_pnl": 6.0,
+   "float_pnl": 38.77
   },
   "510300": {
    "shares": 900,
@@ -206,7 +168,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 4.08,
+   "last_px": 4.068,
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
@@ -218,8 +180,8 @@
     7182.3423564899995
    ],
    "last_add": 3.9889935,
-   "day_pnl": -44.1,
-   "float_pnl": 80.83
+   "day_pnl": -10.8,
+   "float_pnl": 70.03
   },
   "159985": {
    "shares": 7800,
@@ -229,7 +191,7 @@
    "entry": "2026-11-30",
    "took": [],
    "trail": false,
-   "last_px": 2.203,
+   "last_px": 2.215,
    "hh": 2.306,
    "kind": "right",
    "grade": 1,
@@ -241,8 +203,8 @@
     17212.76177985
    ],
    "last_add": 2.2061025,
-   "day_pnl": -429.0,
-   "float_pnl": -29.36
+   "day_pnl": 93.6,
+   "float_pnl": 64.24
   },
   "512010": {
    "shares": 30400,
@@ -252,7 +214,7 @@
    "entry": "2026-12-01",
    "took": [],
    "trail": false,
-   "last_px": 0.38,
+   "last_px": 0.39,
    "hh": 0.390195,
    "kind": "right",
    "grade": 1,
@@ -264,26 +226,11 @@
     11865.4865784
    ],
    "last_add": 0.390195,
-   "day_pnl": -60.8,
-   "float_pnl": -313.49
+   "day_pnl": 182.4,
+   "float_pnl": -9.49
   }
  },
- "pending": [
-  {
-   "code": "512400",
-   "side": "sell",
-   "shares": "all",
-   "reason": "止损（跌破止损价）",
-   "date": "2026-12-04"
-  },
-  {
-   "code": "159980",
-   "side": "sell",
-   "shares": "all",
-   "reason": "时间止损（10 个交易日仍站不回 MA5）",
-   "date": "2026-12-04"
-  }
- ],
+ "pending": [],
  "trades": [
   {
    "date": "2026-11-18",
@@ -608,6 +555,30 @@
    "fee": 1.14,
    "pnl": 94.79,
    "reason": "反抽到 MA20，先卖一半"
+  },
+  {
+   "date": "2026-12-07",
+   "code": "512400",
+   "name": "有色金属ETF",
+   "side": "卖出",
+   "px": 1.299,
+   "shares": 2800,
+   "amount": 3638.18,
+   "fee": 1.09,
+   "pnl": -73.08,
+   "reason": "止损（跌破止损价）"
+  },
+  {
+   "date": "2026-12-07",
+   "code": "159980",
+   "name": "有色期货ETF",
+   "side": "卖出",
+   "px": 1.877,
+   "shares": 7900,
+   "amount": 14828.78,
+   "fee": 4.45,
+   "pnl": -417.15,
+   "reason": "时间止损（10 个交易日仍站不回 MA5）"
   }
  ],
  "closed": [
@@ -670,6 +641,30 @@
    "days": 6,
    "pnl": 490.67,
    "ret": 13.21
+  },
+  {
+   "code": "512400",
+   "name": "有色金属ETF",
+   "entry": "2026-11-18",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-07",
+   "reason": "止损（跌破止损价）",
+   "days": 13,
+   "pnl": 21.71,
+   "ret": 0.29
+  },
+  {
+   "code": "159980",
+   "name": "有色期货ETF",
+   "entry": "2026-11-18",
+   "kind": "left",
+   "title": "左侧·RSI破20",
+   "exit": "2026-12-07",
+   "reason": "时间止损（10 个交易日仍站不回 MA5）",
+   "days": 13,
+   "pnl": -417.15,
+   "ret": -2.74
   }
  ],
  "nav": [
@@ -798,6 +793,15 @@
    "bench": 1.0094,
    "ew": 0.99323,
    "intraday": false
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 102401.86,
+   "cash": 22272.96,
+   "pos": 78.2,
+   "bench": 1.00643,
+   "ew": 0.99321,
+   "intraday": true
   }
  ],
  "base": {
