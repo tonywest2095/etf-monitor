@@ -13,15 +13,15 @@
     "dc"
    ],
    "trail": false,
-   "last_px": 3.42,
+   "last_px": 3.43,
    "hh": 3.446,
    "kind": "right",
    "grade": 1,
-   "stop": 3.313293680035625,
+   "stop": 3.3141694048703676,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
-   "day_pnl": 51.7,
-   "float_pnl": 1.25
+   "day_pnl": 98.7,
+   "float_pnl": 48.25
   },
   "518880": {
    "shares": 500,
@@ -34,7 +34,7 @@
    ],
    "trail": true,
    "last_px": 7.72,
-   "hh": 7.7,
+   "hh": 7.728,
    "kind": "left",
    "grade": 1,
    "stop": 7.3298602986,
@@ -53,11 +53,11 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 1.867,
+   "last_px": 1.883,
    "hh": 1.949,
    "kind": "left",
    "grade": 1,
-   "stop": 1.805183799787714,
+   "stop": 1.8068849569457346,
    "title": "左侧·RSI破30",
    "last_add": 1.7818904999999998,
    "today_buy": [
@@ -65,8 +65,8 @@
     4100,
     7307.94
    ],
-   "day_pnl": 6.3,
-   "float_pnl": 177.61
+   "day_pnl": 39.9,
+   "float_pnl": 211.21
   },
   "510300": {
    "shares": 900,
@@ -78,11 +78,11 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 4.09,
+   "last_px": 4.088,
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
-   "stop": 3.995622643871958,
+   "stop": 3.9980781693096756,
    "title": "左侧·RSI破30",
    "today_buy": [
     "2026-11-26",
@@ -90,8 +90,8 @@
     7182.3423564899995
    ],
    "last_add": 3.9889935,
-   "day_pnl": 24.3,
-   "float_pnl": 89.83
+   "day_pnl": 22.5,
+   "float_pnl": 88.03
   },
   "159985": {
    "shares": 7800,
@@ -101,7 +101,7 @@
    "entry": "2026-11-30",
    "took": [],
    "trail": false,
-   "last_px": 2.252,
+   "last_px": 2.248,
    "hh": 2.306,
    "kind": "right",
    "grade": 1,
@@ -113,8 +113,8 @@
     17212.76177985
    ],
    "last_add": 2.2061025,
-   "day_pnl": 124.8,
-   "float_pnl": 352.84
+   "day_pnl": 93.6,
+   "float_pnl": 321.64
   },
   "512010": {
    "shares": 30400,
@@ -125,10 +125,10 @@
    "took": [],
    "trail": false,
    "last_px": 0.39,
-   "hh": 0.390195,
+   "hh": 0.4,
    "kind": "right",
    "grade": 1,
-   "stop": 0.3709792542970108,
+   "stop": 0.37359058218514496,
    "title": "右侧·放量拉升",
    "today_buy": [
     "2026-12-01",
@@ -140,7 +140,22 @@
    "float_pnl": -9.49
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "code": "159928",
+   "side": "buy",
+   "amount": 28711.99,
+   "prio": 2.5,
+   "date": "2026-12-08",
+   "reason": "右侧·放量拉升（强），量比 1.55，目标仓位 28%",
+   "meta": {
+    "kind": "right",
+    "grade": 2,
+    "stop": 0.7038500646620338,
+    "title": "右侧·放量拉升"
+   }
+  }
+ ],
  "trades": [
   {
    "date": "2026-11-18",
@@ -823,12 +838,12 @@
   },
   {
    "date": "2026-12-08",
-   "equity": 102803.99,
+   "equity": 102851.59,
    "cash": 45846.69,
    "pos": 55.4,
-   "bench": 1.01188,
-   "ew": 1.00402,
-   "intraday": true
+   "bench": 1.01138,
+   "ew": 1.00594,
+   "intraday": false
   }
  ],
  "base": {
@@ -864,5 +879,5 @@
   "159819": 1.308,
   "_bench": 4.042
  },
- "last_decide": "2026-12-07"
+ "last_decide": "2026-12-08"
 }
