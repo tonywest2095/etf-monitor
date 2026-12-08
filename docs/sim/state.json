@@ -1,7 +1,7 @@
 {
  "start": "2026-11-17",
  "cash0": 100000,
- "cash": 22272.957086315007,
+ "cash": 45846.686545205004,
  "positions": {
   "510880": {
    "shares": 4700,
@@ -13,35 +13,35 @@
     "dc"
    ],
    "trail": false,
-   "last_px": 3.409,
+   "last_px": 3.42,
    "hh": 3.446,
    "kind": "right",
    "grade": 1,
    "stop": 3.313293680035625,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
-   "day_pnl": 169.2,
-   "float_pnl": -50.45
+   "day_pnl": 51.7,
+   "float_pnl": 1.25
   },
   "518880": {
-   "shares": 1000,
-   "cost": 7329.8602986,
+   "shares": 500,
+   "cost": 3664.9301493,
    "invested": 7329.8602986,
-   "realized": 0.0,
+   "realized": 171.99842670000044,
    "entry": "2026-11-20",
    "took": [
     "tp1"
    ],
    "trail": true,
-   "last_px": 7.663,
+   "last_px": 7.72,
    "hh": 7.7,
    "kind": "left",
    "grade": 1,
    "stop": 7.3298602986,
    "title": "左侧·RSI破30",
    "last_add": 7.327661999999999,
-   "day_pnl": 235.0,
-   "float_pnl": 333.14
+   "day_pnl": 28.5,
+   "float_pnl": 195.07
   },
   "513880": {
    "shares": 2100,
@@ -53,7 +53,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 1.864,
+   "last_px": 1.867,
    "hh": 1.949,
    "kind": "left",
    "grade": 1,
@@ -65,100 +65,8 @@
     4100,
     7307.94
    ],
-   "day_pnl": -23.1,
-   "float_pnl": 171.31
-  },
-  "513180": {
-   "shares": 8500,
-   "cost": 3674.9381507999997,
-   "invested": 3674.9381507999997,
-   "realized": 0.0,
-   "entry": "2026-11-23",
-   "took": [],
-   "trail": false,
-   "last_px": 0.438,
-   "hh": 0.46,
-   "kind": "left",
-   "grade": 1,
-   "stop": null,
-   "title": "左侧·RSI破30",
-   "last_add": 0.432216,
-   "today_buy": [
-    "2026-11-23",
-    8500,
-    3674.94
-   ],
-   "day_pnl": 59.5,
-   "float_pnl": 48.06
-  },
-  "515790": {
-   "shares": 11800,
-   "cost": 7428.13887333,
-   "invested": 7428.13887333,
-   "realized": 0.0,
-   "entry": "2026-11-23",
-   "took": [],
-   "trail": false,
-   "last_px": 0.639,
-   "hh": 0.68,
-   "kind": "left",
-   "grade": 1,
-   "stop": null,
-   "title": "左侧·RSI破30",
-   "last_add": 0.6293145,
-   "today_buy": [
-    "2026-11-23",
-    11800,
-    7428.139999999999
-   ],
-   "day_pnl": -82.6,
-   "float_pnl": 112.06
-  },
-  "159870": {
-   "shares": 11700,
-   "cost": 7376.897905649999,
-   "invested": 7376.897905649999,
-   "realized": 0.0,
-   "entry": "2026-11-23",
-   "took": [],
-   "trail": false,
-   "last_px": 0.633,
-   "hh": 0.664,
-   "kind": "left",
-   "grade": 1,
-   "stop": null,
-   "title": "左侧·RSI破30",
-   "last_add": 0.630315,
-   "today_buy": [
-    "2026-11-23",
-    11700,
-    7376.9
-   ],
-   "day_pnl": 46.8,
-   "float_pnl": 29.2
-  },
-  "159869": {
-   "shares": 1200,
-   "cost": 1035.2276751599998,
-   "invested": 1035.2276751599998,
-   "realized": 0.0,
-   "entry": "2026-11-23",
-   "took": [],
-   "trail": false,
-   "last_px": 0.89,
-   "hh": 0.951,
-   "kind": "left",
-   "grade": 1,
-   "stop": null,
-   "title": "左侧·RSI破30",
-   "last_add": 0.862431,
-   "today_buy": [
-    "2026-11-23",
-    1200,
-    1035.23
-   ],
-   "day_pnl": 0.0,
-   "float_pnl": 32.77
+   "day_pnl": 6.3,
+   "float_pnl": 177.61
   },
   "510300": {
    "shares": 900,
@@ -170,7 +78,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 4.063,
+   "last_px": 4.09,
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
@@ -182,8 +90,8 @@
     7182.3423564899995
    ],
    "last_add": 3.9889935,
-   "day_pnl": -15.3,
-   "float_pnl": 65.53
+   "day_pnl": 24.3,
+   "float_pnl": 89.83
   },
   "159985": {
    "shares": 7800,
@@ -193,7 +101,7 @@
    "entry": "2026-11-30",
    "took": [],
    "trail": false,
-   "last_px": 2.236,
+   "last_px": 2.252,
    "hh": 2.306,
    "kind": "right",
    "grade": 1,
@@ -205,8 +113,8 @@
     17212.76177985
    ],
    "last_add": 2.2061025,
-   "day_pnl": 257.4,
-   "float_pnl": 228.04
+   "day_pnl": 124.8,
+   "float_pnl": 352.84
   },
   "512010": {
    "shares": 30400,
@@ -228,47 +136,11 @@
     11865.4865784
    ],
    "last_add": 0.390195,
-   "day_pnl": 182.4,
+   "day_pnl": 30.4,
    "float_pnl": -9.49
   }
  },
- "pending": [
-  {
-   "code": "518880",
-   "side": "sell",
-   "shares": 500,
-   "reason": "反抽到 MA20，先卖一半",
-   "date": "2026-12-07"
-  },
-  {
-   "code": "513180",
-   "side": "sell",
-   "shares": "all",
-   "reason": "时间止损（10 个交易日仍站不回 MA5）",
-   "date": "2026-12-07"
-  },
-  {
-   "code": "515790",
-   "side": "sell",
-   "shares": "all",
-   "reason": "时间止损（10 个交易日仍站不回 MA5）",
-   "date": "2026-12-07"
-  },
-  {
-   "code": "159870",
-   "side": "sell",
-   "shares": "all",
-   "reason": "时间止损（10 个交易日仍站不回 MA5）",
-   "date": "2026-12-07"
-  },
-  {
-   "code": "159869",
-   "side": "sell",
-   "shares": "all",
-   "reason": "时间止损（10 个交易日仍站不回 MA5）",
-   "date": "2026-12-07"
-  }
- ],
+ "pending": [],
  "trades": [
   {
    "date": "2026-11-18",
@@ -617,6 +489,66 @@
    "fee": 4.45,
    "pnl": -417.15,
    "reason": "时间止损（10 个交易日仍站不回 MA5）"
+  },
+  {
+   "date": "2026-12-08",
+   "code": "518880",
+   "name": "黄金ETF",
+   "side": "卖出",
+   "px": 7.676,
+   "shares": 500,
+   "amount": 3838.08,
+   "fee": 1.15,
+   "pnl": 172.0,
+   "reason": "反抽到 MA20，先卖一半"
+  },
+  {
+   "date": "2026-12-08",
+   "code": "513180",
+   "name": "恒生科技ETF",
+   "side": "卖出",
+   "px": 0.438,
+   "shares": 8500,
+   "amount": 3721.14,
+   "fee": 1.12,
+   "pnl": 45.08,
+   "reason": "时间止损（10 个交易日仍站不回 MA5）"
+  },
+  {
+   "date": "2026-12-08",
+   "code": "515790",
+   "name": "光伏ETF",
+   "side": "卖出",
+   "px": 0.639,
+   "shares": 11800,
+   "amount": 7536.43,
+   "fee": 2.26,
+   "pnl": 106.03,
+   "reason": "时间止损（10 个交易日仍站不回 MA5）"
+  },
+  {
+   "date": "2026-12-08",
+   "code": "159870",
+   "name": "化工ETF",
+   "side": "卖出",
+   "px": 0.634,
+   "shares": 11700,
+   "amount": 7414.09,
+   "fee": 2.22,
+   "pnl": 34.97,
+   "reason": "时间止损（10 个交易日仍站不回 MA5）"
+  },
+  {
+   "date": "2026-12-08",
+   "code": "159869",
+   "name": "游戏ETF",
+   "side": "卖出",
+   "px": 0.893,
+   "shares": 1200,
+   "amount": 1071.06,
+   "fee": 0.32,
+   "pnl": 35.52,
+   "reason": "时间止损（10 个交易日仍站不回 MA5）"
   }
  ],
  "closed": [
@@ -703,6 +635,54 @@
    "days": 13,
    "pnl": -417.15,
    "ret": -2.74
+  },
+  {
+   "code": "513180",
+   "name": "恒生科技ETF",
+   "entry": "2026-11-23",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-08",
+   "reason": "时间止损（10 个交易日仍站不回 MA5）",
+   "days": 11,
+   "pnl": 45.08,
+   "ret": 1.23
+  },
+  {
+   "code": "515790",
+   "name": "光伏ETF",
+   "entry": "2026-11-23",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-08",
+   "reason": "时间止损（10 个交易日仍站不回 MA5）",
+   "days": 11,
+   "pnl": 106.03,
+   "ret": 1.43
+  },
+  {
+   "code": "159870",
+   "name": "化工ETF",
+   "entry": "2026-11-23",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-08",
+   "reason": "时间止损（10 个交易日仍站不回 MA5）",
+   "days": 11,
+   "pnl": 34.97,
+   "ret": 0.47
+  },
+  {
+   "code": "159869",
+   "name": "游戏ETF",
+   "entry": "2026-11-23",
+   "kind": "left",
+   "title": "左侧·RSI破30",
+   "exit": "2026-12-08",
+   "reason": "时间止损（10 个交易日仍站不回 MA5）",
+   "days": 11,
+   "pnl": 35.52,
+   "ret": 3.43
   }
  ],
  "nav": [
@@ -840,6 +820,15 @@
    "bench": 1.0052,
    "ew": 0.99107,
    "intraday": false
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 102803.99,
+   "cash": 45846.69,
+   "pos": 55.4,
+   "bench": 1.01188,
+   "ew": 1.00402,
+   "intraday": true
   }
  ],
  "base": {
