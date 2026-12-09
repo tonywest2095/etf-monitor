@@ -58,6 +58,14 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;display:f
 nav a,.sort button{flex:none;font:inherit;font-size:13px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;cursor:pointer}
 nav a:focus-visible,.sort button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .sort button[aria-pressed="true"]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.ovhead{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.filt{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.filt .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+.filt button{font:inherit;font-size:13px;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:4px 11px;cursor:pointer;white-space:nowrap}
+.filt button[aria-pressed="true"]{background:var(--ink);color:var(--card);border-color:var(--ink);font-weight:600}
+.filt button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#ov tr.hide{display:none}
+#ovempty{display:none;padding:14px 10px;color:var(--mute);font-size:13px}
 section{display:flex;flex-direction:column;gap:10px;scroll-margin-top:52px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
 .opp{background:var(--card);border-radius:8px;padding:12px 14px;border-left:4px solid var(--line);display:flex;flex-direction:column;gap:8px}
@@ -145,6 +153,25 @@ JS = """
     b.setAttribute('aria-pressed','true'); b.dataset.dir=dir;
     [].slice.call(tb.rows).sort(function(a,c){return dir*(a.dataset[k]-c.dataset[k])}).forEach(function(r){tb.appendChild(r)});
   })});
+})();
+(function(){
+  var box=document.getElementById('ovfilt'); if(!box) return;
+  var rows=[].slice.call(document.querySelectorAll('#ov tbody tr')), empty=document.getElementById('ovempty');
+  var st={tier:box.dataset.tier, cat:'all'};
+  try{var sv=JSON.parse(localStorage.getItem('etf-ovfilt')||'{}'); if(sv.tier&&box.querySelector('[data-tier="'+sv.tier+'"]'))st.tier=sv.tier;
+      if(sv.cat&&box.querySelector('[data-cat="'+sv.cat+'"]'))st.cat=sv.cat}catch(e){}
+  function apply(){
+    var n=0;
+    rows.forEach(function(r){var ok=(+r.dataset.tier<=+st.tier)&&(st.cat==='all'||r.dataset.cat===st.cat);
+      r.classList.toggle('hide',!ok); if(ok)n++});
+    empty.style.display=n?'none':'block';
+    box.querySelectorAll('button').forEach(function(b){
+      var on=b.dataset.tier?b.dataset.tier===st.tier:b.dataset.cat===st.cat; b.setAttribute('aria-pressed',on)});
+    try{localStorage.setItem('etf-ovfilt',JSON.stringify(st))}catch(e){}
+  }
+  box.addEventListener('click',function(e){var b=e.target.closest('button'); if(!b) return;
+    if(b.dataset.tier)st.tier=b.dataset.tier; else st.cat=b.dataset.cat; apply()});
+  apply();
 })();
 """
 
@@ -312,6 +339,25 @@ def sell_row(r):
             f'<div class="why">{E(why)} · 止盈线 {r["chandelier"]}</div></div>')
 
 
+TIER = {p["code"]: p["tier"] for p in C.POOL}
+TIER_LABEL = {1: "核心 10", 2: "扩展 20", 3: "全池 30"}
+
+
+def ov_filters(rows):
+    """全池总览右侧的筛选按钮：档位（核心10 / 扩展20 / 全池30）+ 分类。"""
+    tiers = sorted({TIER.get(r["code"], 3) for r in rows})
+    cats = [c for c in C.CAT_ORDER if any(r["cat"] == c for r in rows)]
+    top = tiers[-1]
+    b = [f'<button type="button" data-tier="{t}" aria-pressed="{str(t == top).lower()}">{TIER_LABEL[t]}</button>'
+         for t in tiers] if len(tiers) > 1 else []
+    if b:
+        b.append('<span class="sep" aria-hidden="true"></span>')
+    b.append('<button type="button" data-cat="all" aria-pressed="true">全部</button>')
+    b += [f'<button type="button" data-cat="{E(c)}" aria-pressed="false">{E(c)}</button>' for c in cats]
+    return (f'<div class="filt" id="ovfilt" data-tier="{top}" role="group" aria-label="筛选全池总览">'
+            + "".join(b) + "</div>")
+
+
 def ov_row(r, i):
     kind = (r["buy"][0]["kind"] if r["buy"] else "sell" if r["sell"] else "")
     rsi = r["rsi"]
@@ -325,7 +371,8 @@ def ov_row(r, i):
     if m["above"] and m["mid_golden"]:
         mk = f'<b class="hot up">{mk}</b>'
     macd_key = (2 if m["above"] else 0) + (1 if m["golden"] else 0)
-    return (f'<tr data-ord="{i}" data-rsi="{rsi}" data-ma="{ma_n}" data-vr="{vr}" data-macd="{macd_key}" '
+    tier = TIER.get(r["code"], 3)
+    return (f'<tr data-tier="{tier}" data-cat="{E(r["cat"])}" data-ord="{i}" data-rsi="{rsi}" data-ma="{ma_n}" data-vr="{vr}" data-macd="{macd_key}" '
             f'data-ath="{r["dd_ath"]}" data-d60="{r["dd_60"]}">'
             f'<td class="sg {kind}"><a href="#e{r["code"]}">{E(r["name"].replace("ETF", ""))}<span class="cd">{r["code"]}</span></a></td>'
             f'<td class="num {rcls}"><b>{rsi:.1f}</b></td><td>{arrows}</td><td class="num">{vr_html}</td>'
@@ -433,7 +480,8 @@ def render(res: dict, info: dict) -> str:
     # 总览表
     def th(label, k, d):
         return f'<th><button data-k="{k}" data-d="{d}" aria-pressed="false">{label}</button></th>'
-    h.append('<section id="ov"><h2>全池总览 <small>点表头排序，点名称看均线图</small></h2><div class="tblwrap"><table><thead><tr>'
+    h.append('<section id="ov"><div class="ovhead"><h2>全池总览 <small>点表头排序，点名称看均线图</small></h2>'
+             + ov_filters(rows) + '</div><div class="tblwrap"><table><thead><tr>'
              + th("名称", "ord", 1) + th("RSI14", "rsi", 1) + th("三线", "ma", -1) + th("量比", "vr", -1)
              + th("MACD", "macd", -1) + th("距历史高点", "ath", 1) + th("距60日高点", "d60", 1) + "</tr></thead><tbody>")
     i = 0
@@ -441,7 +489,7 @@ def render(res: dict, info: dict) -> str:
         for r in (x for x in rows if x["cat"] == cat):
             h.append(ov_row(r, i))
             i += 1
-    h.append('</tbody></table></div><div class="foot">名称左侧色条：蓝 = 左侧低吸，红 = 右侧启动，黄 = 高抛提示。'
+    h.append('</tbody></table><div id="ovempty">这个组合下没有标的，换个分类试试。</div></div><div class="foot">名称左侧色条：蓝 = 左侧低吸，红 = 右侧启动，黄 = 高抛提示。'
              '三线 = MA3、MA5、MA7 今天各自的方向。MACD 列：上 / 下 = 在0轴上方 / 下方，穿 = 正在穿越；金5 = 金叉第5天，死3 = 死叉第3天；红色加粗 = 0轴上方的金叉中期。'
              '量比加粗 = 放量（≥1.2）。</div></section>')
 
