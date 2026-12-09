@@ -39,6 +39,10 @@ h2 small{font-size:12.5px;font-weight:400;color:var(--mute)}
 .num{font-family:var(--num);font-variant-numeric:tabular-nums}
 .mute{color:var(--mute)} .up{color:var(--up)} .down{color:var(--down)}
 .head{display:flex;flex-direction:column;gap:6px}
+.hrow{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.theme{flex:none;display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:13px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 11px;cursor:pointer;margin-top:1px}
+.theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.theme svg{width:15px;height:15px;display:block}
 .head .meta{font-size:12.5px;color:var(--mute);display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center}
 .badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;background:var(--accent);color:var(--card)}
 .badge.noon{background:var(--warn)}
@@ -143,6 +147,33 @@ JS = """
   })});
 })();
 """
+
+# ---------------------------------------------------------------- 亮色 / 深色切换
+# 默认跟随手机系统；点按钮后记住选择（存在本机浏览器里，换设备需要重新点一次）。
+THEME_HEAD = """<script>try{var t=localStorage.getItem('etf-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>"""
+
+SUN = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">'
+       '<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8'
+       'M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>')
+MOON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">'
+        '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>')
+THEME_BTN = '<button class="theme" id="themeBtn" type="button" aria-label="切换亮色或深色">' + SUN + '<span>亮色</span></button>'
+
+THEME_JS = """
+(function(){
+  var b=document.getElementById('themeBtn'); if(!b) return;
+  var root=document.documentElement, mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+  var SUN=%s, MOON=%s;
+  function cur(){var t=root.getAttribute('data-theme'); return t||(mq&&mq.matches?'dark':'light')}
+  function paint(){var d=cur()==='dark'; b.innerHTML=(d?SUN:MOON)+'<span>'+(d?'亮色':'深色')+'</span>';
+    b.setAttribute('aria-label',d?'切换到亮色':'切换到深色')}
+  b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark'; root.setAttribute('data-theme',n);
+    try{localStorage.setItem('etf-theme',n)}catch(e){} paint()});
+  if(mq&&mq.addEventListener) mq.addEventListener('change',paint);
+  paint();
+})();
+""" % (repr(SUN), repr(MOON))
+
 
 FLAG_CN = {"qdii": "跨境·看溢价", "fut": "期货·有展期损耗", "t0": "T+0", "hk": "港股"}
 
@@ -350,7 +381,7 @@ def render(res: dict, info: dict) -> str:
     title = "ETF 低吸高抛日报"
     sn, scls = SESSION_CN[session]
     srcs = sorted({SOURCE_CN.get(r["source"], r["source"]) for r in rows})
-    h = [f'<header class="head"><h1>{title}</h1>'
+    h = [f'<header class="head"><div class="hrow"><h1>{title}</h1>{THEME_BTN}</div>'
          f'<div class="meta"><span class="badge {scls}">{sn}</span><span>行情日 {info["date"]}</span>'
          f'<span>生成于 {info["generated"][-5:]}</span><span>{len(rows)} 只 · {E("、".join(srcs))}</span>'
          f'<a href="sim.html">模拟盘收益 →</a></div></header>']
@@ -445,8 +476,8 @@ def render(res: dict, info: dict) -> str:
 
     return (f'<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{title}</title><style>{CSS}</style></head><body><div class="wrap">'
-            + "\n".join(h) + f"</div><script>{JS}</script></body></html>")
+            f'<title>{title}</title>{THEME_HEAD}<style>{CSS}</style></head><body><div class="wrap">'
+            + "\n".join(h) + f"</div><script>{JS}{THEME_JS}</script></body></html>")
 
 
 def text_summary(res: dict, info: dict, url: str = "") -> str:

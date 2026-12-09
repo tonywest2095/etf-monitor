@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ETF 模拟盘</title><style>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ETF 模拟盘</title><script>try{var t=localStorage.getItem('etf-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script><style>
 :root{
   /* 版式：手机单列，摘要在前、明细在后；红涨绿跌；左侧=蓝、右侧=红、高抛=琥珀 */
   --bg:#f3f4f7; --card:#ffffff; --ink:#141a26; --mute:#5d6676; --line:#e1e4ea; --soft:#eef0f4;
@@ -31,6 +31,10 @@ h2 small{font-size:12.5px;font-weight:400;color:var(--mute)}
 .num{font-family:var(--num);font-variant-numeric:tabular-nums}
 .mute{color:var(--mute)} .up{color:var(--up)} .down{color:var(--down)}
 .head{display:flex;flex-direction:column;gap:6px}
+.hrow{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.theme{flex:none;display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:13px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 11px;cursor:pointer;margin-top:1px}
+.theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.theme svg{width:15px;height:15px;display:block}
 .head .meta{font-size:12.5px;color:var(--mute);display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center}
 .badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;background:var(--accent);color:var(--card)}
 .badge.noon{background:var(--warn)}
@@ -127,7 +131,7 @@ dl.gloss dt{font-weight:600} dl.gloss dd{margin:0;color:var(--mute)}
 .tile span{white-space:normal}
 @media (max-width:600px){.tiles{grid-template-columns:repeat(2,1fr)}}
 .wrap{overflow-x:hidden}
-</style></head><body><div class="wrap"><header class="head"><h1>ETF 模拟盘 · 自动跟单日报信号</h1><div class="meta"><span class="badge ">收盘</span><span>2026-11-17 开户</span><span>初始资金 10 万</span><span>单只上限 50%</span><span>更新于 12-09 17:39</span><a href="./">← 返回日报</a></div></header>
+</style></head><body><div class="wrap"><header class="head"><div class="hrow"><h1>ETF 模拟盘 · 自动跟单日报信号</h1><button class="theme" id="themeBtn" type="button" aria-label="切换亮色或深色"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span>亮色</span></button></div><div class="meta"><span class="badge ">收盘</span><span>2026-11-17 开户</span><span>初始资金 10 万</span><span>单只上限 50%</span><span>更新于 12-09 17:39</span><a href="./">← 返回日报</a></div></header>
 <div class="banner">模拟盘刚运行 17 个交易日，样本太少，先看下方「历史回测」了解这套规则长期大概什么样。</div>
 <nav><a href="#now">账户</a><a href="#hold">持仓</a><a href="#todo">待成交</a><a href="#trades">成交</a><a href="#score">成绩单</a><a href="#bt">历史回测</a><a href="#rules">规则</a></nav>
 <section id="now"><h2>账户概况 <small>与沪深300、池子等权持有对比</small></h2>
@@ -153,4 +157,17 @@ dl.gloss dt{font-weight:600} dl.gloss dd{margin:0;color:var(--mute)}
 <div class="sub"><div>回测期平均仓位 90%，共平仓 275 笔，同期沪深300最大回撤 -22.2%。</div></div>
 <div class="tblwrap"><table><thead><tr><th>入场信号</th><th>笔数</th><th>胜率</th><th>平均每笔</th><th>赚亏比</th><th>合计盈亏</th><th>平均持有天</th></tr></thead><tbody><tr><td>左侧·RSI破30</td><td class="num">79</td><td class="num">62%</td><td><span class="num up">+1.73%</span></td><td class="num">1.41</td><td class="num up">+7,142</td><td class="num">14</td></tr><tr><td>左侧·RSI破20</td><td class="num">9</td><td class="num">56%</td><td><span class="num up">+0.50%</span></td><td class="num">1.06</td><td class="num down">-355</td><td class="num">17</td></tr><tr><td>右侧·放量拉升</td><td class="num">187</td><td class="num">39%</td><td><span class="num up">+0.21%</span></td><td class="num">1.74</td><td class="num up">+14,644</td><td class="num">16</td></tr></tbody></table></div><div class="tblwrap"><table><thead><tr><th>离场原因</th><th>笔数</th><th>平均每笔</th><th>合计盈亏</th></tr></thead><tbody><tr><td>止损</td><td class="num">104</td><td><span class="num down">-3.60%</span></td><td class="num down">-52,397</td></tr><tr><td>移动止盈</td><td class="num">54</td><td><span class="num up">+6.01%</span></td><td class="num up">+59,249</td></tr><tr><td>时间止损</td><td class="num">43</td><td><span class="num down">-1.73%</span></td><td class="num down">-7,628</td></tr><tr><td>高位死叉</td><td class="num">24</td><td><span class="num up">+1.68%</span></td><td class="num up">+3,185</td></tr><tr><td>反抽到 MA20</td><td class="num">22</td><td><span class="num up">+5.59%</span></td><td class="num up">+5,367</td></tr><tr><td>破止盈线</td><td class="num">11</td><td><span class="num up">+1.30%</span></td><td class="num up">+614</td></tr><tr><td>涨后三线拐头</td><td class="num">9</td><td><span class="num up">+4.03%</span></td><td class="num up">+7,474</td></tr><tr><td>超买</td><td class="num">6</td><td><span class="num up">+13.96%</span></td><td class="num up">+5,235</td></tr><tr><td>涨后三线拐头；高位死叉</td><td class="num">2</td><td><span class="num up">+3.27%</span></td><td class="num up">+332</td></tr></tbody></table></div>
 </section>
-<section id="rules"><h2>交易规则 <small>改参数在 config.py 的「模拟盘」一节</small></h2><details open><summary>模拟盘怎么下单</summary><ol><li>只在收盘后（15:45 那次）按日报信号下单，订单在下一交易日开盘价成交；买入价 +0.05% 滑点，卖出价 −0.05%，双边手续费 3‱。开盘涨停买不进，开盘跌停卖不出。</li><li>左侧低吸：RSI14 跌破 30 / 20 / 10 依次加到单只上限的 30%/60%/100%（即 15%/30%/50% 总资产）；年线下方减半，高波动再减半。只在当天新跌破那一档时买（开户当天补上近 3 天内的）。</li><li>左侧离场：反抽到 MA20 先卖一半，剩下的保本 + 吊灯止盈线跟踪；10 个交易日仍站不回 MA5 认错清仓；三档打满后再跌 2×ATR 止损。</li><li>右侧跟随：MA3/5/7 同步向上 + 放量，启动 3 天内且不过热才买；仓位按“跌到止损价（收盘价 − 2×ATR）最多亏总资产 1%”计算，单只不超过 50%；止损价随吊灯止盈线只上移不下移，跌破即清仓。</li><li>高抛：RSI ≥ 80、涨后三线拐头、高位死叉，各触发一次就卖一半；跌破吊灯止盈线清仓；RSI ≥ 70 时把止损收紧到吊灯止盈线。</li><li>减半后剩余不到总资产 3% 的直接清掉；现金不够时，深度超卖与强右侧优先。不加杠杆、不做空。</li><li>市值用前复权价计算，ETF 分红没有单独入账（红利类 ETF 的收益会略被低估）。</li></ol></details><div class="foot">模拟盘只用来检验规则，不构成投资建议。</div></section></div></body></html>
+<section id="rules"><h2>交易规则 <small>改参数在 config.py 的「模拟盘」一节</small></h2><details open><summary>模拟盘怎么下单</summary><ol><li>只在收盘后（15:45 那次）按日报信号下单，订单在下一交易日开盘价成交；买入价 +0.05% 滑点，卖出价 −0.05%，双边手续费 3‱。开盘涨停买不进，开盘跌停卖不出。</li><li>左侧低吸：RSI14 跌破 30 / 20 / 10 依次加到单只上限的 30%/60%/100%（即 15%/30%/50% 总资产）；年线下方减半，高波动再减半。只在当天新跌破那一档时买（开户当天补上近 3 天内的）。</li><li>左侧离场：反抽到 MA20 先卖一半，剩下的保本 + 吊灯止盈线跟踪；10 个交易日仍站不回 MA5 认错清仓；三档打满后再跌 2×ATR 止损。</li><li>右侧跟随：MA3/5/7 同步向上 + 放量，启动 3 天内且不过热才买；仓位按“跌到止损价（收盘价 − 2×ATR）最多亏总资产 1%”计算，单只不超过 50%；止损价随吊灯止盈线只上移不下移，跌破即清仓。</li><li>高抛：RSI ≥ 80、涨后三线拐头、高位死叉，各触发一次就卖一半；跌破吊灯止盈线清仓；RSI ≥ 70 时把止损收紧到吊灯止盈线。</li><li>减半后剩余不到总资产 3% 的直接清掉；现金不够时，深度超卖与强右侧优先。不加杠杆、不做空。</li><li>市值用前复权价计算，ETF 分红没有单独入账（红利类 ETF 的收益会略被低估）。</li></ol></details><div class="foot">模拟盘只用来检验规则，不构成投资建议。</div></section></div><script>
+(function(){
+  var b=document.getElementById('themeBtn'); if(!b) return;
+  var root=document.documentElement, mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+  var SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>', MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+  function cur(){var t=root.getAttribute('data-theme'); return t||(mq&&mq.matches?'dark':'light')}
+  function paint(){var d=cur()==='dark'; b.innerHTML=(d?SUN:MOON)+'<span>'+(d?'亮色':'深色')+'</span>';
+    b.setAttribute('aria-label',d?'切换到亮色':'切换到深色')}
+  b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark'; root.setAttribute('data-theme',n);
+    try{localStorage.setItem('etf-theme',n)}catch(e){} paint()});
+  if(mq&&mq.addEventListener) mq.addEventListener('change',paint);
+  paint();
+})();
+</script></body></html>
