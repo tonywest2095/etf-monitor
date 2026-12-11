@@ -17,7 +17,7 @@
    "hh": 3.447,
    "kind": "right",
    "grade": 1,
-   "stop": 3.3163705582810823,
+   "stop": 3.3171298041181476,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
    "day_pnl": -56.4,
@@ -33,15 +33,15 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 7.462,
+   "last_px": 7.47,
    "hh": 7.754,
    "kind": "left",
    "grade": 1,
    "stop": 7.3298602986,
    "title": "左侧·RSI破30",
    "last_add": 7.327661999999999,
-   "day_pnl": -123.5,
-   "float_pnl": 66.07
+   "day_pnl": -119.5,
+   "float_pnl": 70.07
   },
   "513880": {
    "shares": 2100,
@@ -53,7 +53,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 1.814,
+   "last_px": 1.813,
    "hh": 1.949,
    "kind": "left",
    "grade": 1,
@@ -65,8 +65,8 @@
     4100,
     7307.94
    ],
-   "day_pnl": -113.4,
-   "float_pnl": 66.31
+   "day_pnl": -115.5,
+   "float_pnl": 64.21
   },
   "510300": {
    "shares": 900,
@@ -78,7 +78,7 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 4.06,
+   "last_px": 4.07,
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
@@ -90,8 +90,8 @@
     7182.3423564899995
    ],
    "last_add": 3.9889935,
-   "day_pnl": -29.7,
-   "float_pnl": 62.83
+   "day_pnl": -20.7,
+   "float_pnl": 71.83
   },
   "159985": {
    "shares": 7800,
@@ -124,7 +124,7 @@
    "entry": "2026-12-01",
    "took": [],
    "trail": false,
-   "last_px": 0.389,
+   "last_px": 0.39,
    "hh": 0.4,
    "kind": "right",
    "grade": 1,
@@ -136,8 +136,8 @@
     11865.4865784
    ],
    "last_add": 0.390195,
-   "day_pnl": 30.4,
-   "float_pnl": -39.89
+   "day_pnl": 60.8,
+   "float_pnl": -9.49
   },
   "159928": {
    "shares": 39100,
@@ -148,10 +148,10 @@
    "took": [],
    "trail": true,
    "last_px": 0.75,
-   "hh": 0.749,
+   "hh": 0.75,
    "kind": "right",
    "grade": 2,
-   "stop": 0.7092867636609177,
+   "stop": 0.7109805662565665,
    "title": "右侧·放量拉升",
    "today_buy": [
     "2026-12-09",
@@ -163,7 +163,29 @@
    "float_pnl": 641.77
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "code": "513880",
+   "side": "sell",
+   "shares": "all",
+   "reason": "移动止盈（跌破吊灯止盈线）",
+   "date": "2026-12-11"
+  },
+  {
+   "code": "515220",
+   "side": "buy",
+   "amount": 20970.75,
+   "prio": 1.5,
+   "date": "2026-12-11",
+   "reason": "右侧·放量拉升，量比 1.37，目标仓位 24%",
+   "meta": {
+    "kind": "right",
+    "grade": 1,
+    "stop": 1.130744912192456,
+    "title": "右侧·放量拉升"
+   }
+  }
+ ],
  "trades": [
   {
    "date": "2026-11-18",
@@ -885,12 +907,12 @@
   },
   {
    "date": "2026-12-11",
-   "equity": 102757.85,
+   "equity": 102799.15,
    "cash": 17163.45,
    "pos": 83.3,
-   "bench": 1.00445,
-   "ew": 0.99379,
-   "intraday": true
+   "bench": 1.00693,
+   "ew": 0.99679,
+   "intraday": false
   }
  ],
  "base": {
@@ -926,5 +948,5 @@
   "159819": 1.308,
   "_bench": 4.042
  },
- "last_decide": "2026-12-10"
+ "last_decide": "2026-12-11"
 }
