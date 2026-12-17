@@ -13,15 +13,15 @@
     "dc"
    ],
    "trail": false,
-   "last_px": 3.44,
+   "last_px": 3.43,
    "hh": 3.47,
    "kind": "right",
    "grade": 1,
-   "stop": 3.343168172507965,
+   "stop": 3.344895956104335,
    "title": "右侧·放量拉升",
    "last_add": 3.4187084999999997,
-   "day_pnl": -42.3,
-   "float_pnl": 95.25
+   "day_pnl": -89.3,
+   "float_pnl": 48.25
   },
   "518880": {
    "shares": 500,
@@ -33,15 +33,15 @@
     "tp1"
    ],
    "trail": true,
-   "last_px": 7.55,
+   "last_px": 7.56,
    "hh": 7.754,
    "kind": "left",
    "grade": 1,
-   "stop": 7.3298602986,
+   "stop": 7.334693676883255,
    "title": "左侧·RSI破30",
    "last_add": 7.327661999999999,
-   "day_pnl": 2.0,
-   "float_pnl": 110.07
+   "day_pnl": 7.0,
+   "float_pnl": 115.07
   },
   "510300": {
    "shares": 900,
@@ -57,7 +57,7 @@
    "hh": 4.195,
    "kind": "left",
    "grade": 1,
-   "stop": 4.016392740711708,
+   "stop": 4.023150402089443,
    "title": "左侧·RSI破30",
    "today_buy": [
     "2026-11-26",
@@ -74,13 +74,15 @@
    "invested": 11865.4865784,
    "realized": 0.0,
    "entry": "2026-12-01",
-   "took": [],
+   "took": [
+    "dc"
+   ],
    "trail": false,
-   "last_px": 0.39,
+   "last_px": 0.38,
    "hh": 0.4,
    "kind": "right",
    "grade": 1,
-   "stop": 0.3749116135508688,
+   "stop": 0.37515772278703124,
    "title": "右侧·放量拉升",
    "today_buy": [
     "2026-12-01",
@@ -88,8 +90,8 @@
     11865.4865784
    ],
    "last_add": 0.390195,
-   "day_pnl": 121.6,
-   "float_pnl": -9.49
+   "day_pnl": -182.4,
+   "float_pnl": -313.49
   },
   "159928": {
    "shares": 39100,
@@ -122,11 +124,11 @@
    "entry": "2026-12-14",
    "took": [],
    "trail": false,
-   "last_px": 1.22,
-   "hh": 1.23,
+   "last_px": 1.21,
+   "hh": 1.24,
    "kind": "right",
    "grade": 1,
-   "stop": 1.1539277908637895,
+   "stop": 1.1625349894755597,
    "title": "右侧·放量拉升",
    "today_buy": [
     "2026-12-14",
@@ -134,8 +136,8 @@
     20878.292409239995
    ],
    "last_add": 1.172586,
-   "day_pnl": -71.2,
-   "float_pnl": 837.71
+   "day_pnl": -249.2,
+   "float_pnl": 659.71
   },
   "159870": {
    "shares": 25700,
@@ -145,7 +147,7 @@
    "entry": "2026-12-15",
    "took": [],
    "trail": false,
-   "last_px": 0.659,
+   "last_px": 0.655,
    "hh": 0.667,
    "kind": "right",
    "grade": 1,
@@ -157,11 +159,33 @@
     16898.410452735
    ],
    "last_add": 0.6573285,
-   "day_pnl": -25.7,
-   "float_pnl": 37.89
+   "day_pnl": -128.5,
+   "float_pnl": -64.91
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "code": "512010",
+   "side": "sell",
+   "shares": 15200,
+   "reason": "高位死叉",
+   "date": "2026-12-17"
+  },
+  {
+   "code": "562500",
+   "side": "buy",
+   "amount": 5794.94,
+   "prio": 1.5,
+   "date": "2026-12-17",
+   "reason": "右侧·放量拉升，量比 1.40，目标仓位 13%",
+   "meta": {
+    "kind": "right",
+    "grade": 1,
+    "stop": 0.8288084807382953,
+    "title": "右侧·放量拉升"
+   }
+  }
+ ],
  "trades": [
   {
    "date": "2026-11-18",
@@ -991,12 +1015,12 @@
   },
   {
    "date": "2026-12-17",
-   "equity": 102675.34,
+   "equity": 102048.54,
    "cash": 18.94,
    "pos": 100.0,
    "bench": 1.00668,
-   "ew": 1.00383,
-   "intraday": true
+   "ew": 1.00321,
+   "intraday": false
   }
  ],
  "base": {
@@ -1032,5 +1056,5 @@
   "159819": 1.308,
   "_bench": 4.042
  },
- "last_decide": "2026-12-16"
+ "last_decide": "2026-12-17"
 }
