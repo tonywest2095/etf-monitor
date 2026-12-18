@@ -2,7 +2,7 @@
  "info": {
   "session": "close",
   "date": "2026-12-18",
-  "generated": "2026-12-18 18:05",
+  "generated": "2026-12-18 22:25",
   "demo": false,
   "problems": []
  },
@@ -607,7 +607,7 @@
      "grade": 1,
      "title": "高位死叉",
      "why": "涨热后 MACD 0轴上方死叉第 1 天",
-     "fresh": true
+     "fresh": false
     }
    ],
    "watch": [],
@@ -796,7 +796,7 @@
      "grade": 1,
      "title": "三线拐头",
      "why": "涨后 MA3/MA5/MA7 同步向下第 2 天",
-     "fresh": true
+     "fresh": false
     }
    ],
    "watch": [],
