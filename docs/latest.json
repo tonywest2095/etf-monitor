@@ -2,7 +2,7 @@
  "info": {
   "session": "close",
   "date": "2026-12-23",
-  "generated": "2026-12-23 18:58",
+  "generated": "2026-12-23 23:13",
   "demo": false,
   "problems": []
  },
@@ -260,10 +260,10 @@
     "qdii",
     "t0"
    ],
-   "source": "eastmoney",
+   "source": "tencent",
    "date": "2026-12-23",
-   "listed": "2013-05",
-   "bars": 3309,
+   "listed": "2024-05",
+   "bars": 641,
    "close": 2.21,
    "chg": 0.0,
    "amount_yi": 3.2,
@@ -302,11 +302,11 @@
     2.152
    ],
    "bias": 3.6,
-   "atr_pct": 1.91,
+   "atr_pct": 1.89,
    "high_vol": false,
    "vol20": 22.4,
    "ret_rs": 7.9,
-   "chandelier": 2.091,
+   "chandelier": 2.093,
    "buy": [],
    "sell": [],
    "watch": [
@@ -1800,7 +1800,7 @@
      "grade": 1,
      "title": "三线拐头",
      "why": "涨后 MA3/MA5/MA7 同步向下第 2 天",
-     "fresh": true
+     "fresh": false
     }
    ],
    "watch": [],
