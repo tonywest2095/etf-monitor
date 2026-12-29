@@ -56,7 +56,7 @@
    "entry": "2026-12-14",
    "took": [],
    "trail": false,
-   "last_px": 1.19,
+   "last_px": 1.186,
    "hh": 1.24,
    "kind": "right",
    "grade": 1,
@@ -68,8 +68,8 @@
     20878.292409239995
    ],
    "last_add": 1.172586,
-   "day_pnl": -160.2,
-   "float_pnl": 303.71
+   "day_pnl": -231.4,
+   "float_pnl": 232.51
   },
   "159870": {
    "shares": 12900,
@@ -127,7 +127,7 @@
    "entry": "2026-12-22",
    "took": [],
    "trail": false,
-   "last_px": 2.225,
+   "last_px": 2.23,
    "hh": 2.26,
    "kind": "right",
    "grade": 1,
@@ -139,8 +139,8 @@
     25214.158979099997
    ],
    "last_add": 2.211105,
-   "day_pnl": 193.8,
-   "float_pnl": 150.84
+   "day_pnl": 250.8,
+   "float_pnl": 207.84
   },
   "513880": {
    "shares": 1500,
@@ -173,7 +173,7 @@
    "entry": "2026-12-29",
    "took": [],
    "trail": false,
-   "last_px": 0.97,
+   "last_px": 0.971,
    "hh": 0.98049,
    "kind": "left",
    "grade": 1,
@@ -185,8 +185,8 @@
     7552.0379319
    ],
    "last_add": 0.98049,
-   "day_pnl": -83.04,
-   "float_pnl": -83.04
+   "day_pnl": -75.34,
+   "float_pnl": -75.34
   }
  },
  "pending": [
@@ -1262,11 +1262,11 @@
   },
   {
    "date": "2026-12-29",
-   "equity": 101321.31,
+   "equity": 101314.81,
    "cash": 8325.51,
    "pos": 91.8,
    "bench": 0.98664,
-   "ew": 0.98282,
+   "ew": 0.98272,
    "intraday": false
   }
  ],
