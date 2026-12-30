@@ -2,7 +2,7 @@
  "info": {
   "session": "close",
   "date": "2026-12-30",
-  "generated": "2026-12-30 19:18",
+  "generated": "2026-12-30 23:34",
   "demo": false,
   "problems": []
  },
@@ -212,7 +212,7 @@
      },
      "is_new": true,
      "twins": [],
-     "fresh": true
+     "fresh": false
     }
    ],
    "sell": [],
@@ -871,7 +871,7 @@
      "grade": 1,
      "title": "偏热",
      "why": "RSI14 = 70.0 ≥ 70，不追，持有者收紧止盈",
-     "fresh": true
+     "fresh": false
     }
    ],
    "watch": [
