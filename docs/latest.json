@@ -2,16 +2,16 @@
  "info": {
   "session": "close",
   "date": "2026-12-31",
-  "generated": "2026-12-31 19:38",
+  "generated": "2026-12-31 23:46",
   "demo": false,
   "problems": []
  },
  "temp": {
-  "score": 51,
+  "score": 50,
   "label": "中性",
   "hint": "无明显偏向，按信号逐只对待",
   "cap": 50,
-  "above20": 63,
+  "above20": 60,
   "avg_rsi": 49.8,
   "macd_up": 30,
   "oversold": 1,
@@ -23,14 +23,14 @@
    "name": "上证指数ETF",
    "cat": "宽基",
    "flags": [],
-   "source": "eastmoney",
+   "source": "tencent",
    "date": "2026-12-31",
-   "listed": "2011-03",
-   "bars": 3783,
-   "close": 0.943,
-   "chg": 0.53,
+   "listed": "2024-05",
+   "bars": 641,
+   "close": 0.94,
+   "chg": 0.21,
    "amount_yi": 4.7,
-   "rsi": 52.8,
+   "rsi": 50.6,
    "rsi_prev": 49.0,
    "ma_dirs": [
     true,
@@ -52,42 +52,42 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.0023,
+   "dif": -0.0025,
    "dea": -0.0023,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -11.7,
+   "dd_ath": -12.0,
    "ath_date": "2026-05",
-   "dd_60": -4.5,
+   "dd_60": -4.8,
    "ma_fast": [
-    0.937,
+    0.936,
     0.933,
     0.933
    ],
-   "bias": 0.3,
+   "bias": -0.0,
    "atr_pct": 1.05,
    "high_vol": false,
-   "vol20": 8.6,
-   "ret_rs": -1.2,
+   "vol20": 8.4,
+   "ret_rs": -1.5,
    "chandelier": 0.932,
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 0.3,
-   "rs_rank": 15
+   "rs": -0.1,
+   "rs_rank": 18
   },
   {
    "code": "563300",
    "name": "中证2000ETF",
    "cat": "微盘",
    "flags": [],
-   "source": "eastmoney",
+   "source": "tencent",
    "date": "2026-12-31",
    "listed": "2023-09",
    "bars": 798,
    "close": 1.149,
    "chg": 2.5,
-   "amount_yi": 5.7,
+   "amount_yi": 5.8,
    "rsi": 45.4,
    "rsi_prev": 40.1,
    "ma_dirs": [
@@ -131,7 +131,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -4.2,
+   "rs": -4.3,
    "rs_rank": 25
   },
   {
@@ -139,14 +139,14 @@
    "name": "红利ETF",
    "cat": "红利",
    "flags": [],
-   "source": "eastmoney",
+   "source": "tencent",
    "date": "2026-12-31",
-   "listed": "2007-01",
-   "bars": 4797,
-   "close": 3.519,
-   "chg": -0.62,
+   "listed": "2024-05",
+   "bars": 641,
+   "close": 3.52,
+   "chg": -0.59,
    "amount_yi": 5.7,
-   "rsi": 62.7,
+   "rsi": 62.9,
    "rsi_prev": 67.8,
    "ma_dirs": [
     true,
@@ -168,23 +168,23 @@
     "mid_golden": false,
     "momentum": "动能减弱"
    },
-   "dif": 0.0277,
-   "dea": 0.0195,
+   "dif": 0.0278,
+   "dea": 0.0196,
    "pattern": "多头排列",
    "above_year": true,
-   "dd_ath": -5.3,
-   "ath_date": "2007-10",
+   "dd_ath": -0.8,
+   "ath_date": "2026-12",
    "dd_60": -0.8,
    "ma_fast": [
-    3.517,
+    3.518,
     3.503,
     3.493
    ],
    "bias": 2.0,
-   "atr_pct": 1.17,
+   "atr_pct": 1.18,
    "high_vol": false,
    "vol20": 10.2,
-   "ret_rs": 4.1,
+   "ret_rs": 4.2,
    "chandelier": 3.425,
    "buy": [
     {
@@ -200,14 +200,14 @@
      "days": 2,
      "cuts": [],
      "pos": 20.0,
-     "stop": 3.436,
-     "stop_pct": 2.3,
+     "stop": 3.437,
+     "stop_pct": 2.4,
      "trail": 3.425,
      "stats": {
-      "n": 269,
-      "win": 60.594795539033456,
-      "avg": 2.227051168720571,
-      "worst": -83.28267477203649,
+      "n": 26,
+      "win": 53.84615384615385,
+      "avg": -0.037901594576710565,
+      "worst": -5.479452054794509,
       "fwd": 10
      },
      "is_new": false,
@@ -277,7 +277,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -1.2,
+   "rs": -1.3,
    "rs_rank": 22
   },
   {
@@ -338,7 +338,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 1.8,
+   "rs": 1.7,
    "rs_rank": 11
   },
   {
@@ -396,7 +396,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -11.3,
+   "rs": -11.4,
    "rs_rank": 29
   },
   {
@@ -454,8 +454,8 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 0.3,
-   "rs_rank": 16
+   "rs": 0.2,
+   "rs_rank": 15
   },
   {
    "code": "515880",
@@ -512,7 +512,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -16.3,
+   "rs": -16.4,
    "rs_rank": 30
   },
   {
@@ -570,7 +570,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 3.6,
+   "rs": 3.5,
    "rs_rank": 7
   },
   {
@@ -630,7 +630,7 @@
    "watch": [
     "三线已同步向上 2 天，量比仅 1.04，等放量确认"
    ],
-   "rs": 6.8,
+   "rs": 6.7,
    "rs_rank": 2
   },
   {
@@ -691,7 +691,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -1.8,
+   "rs": -1.9,
    "rs_rank": 23
   },
   {
@@ -752,7 +752,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 1.4,
+   "rs": 1.3,
    "rs_rank": 12
   },
   {
@@ -812,8 +812,8 @@
    "watch": [
     "MACD 低位金叉初期·第3天"
    ],
-   "rs": 0.0,
-   "rs_rank": 18
+   "rs": -0.1,
+   "rs_rank": 19
   },
   {
    "code": "512800",
@@ -893,12 +893,12 @@
      },
      "is_new": false,
      "twins": [],
-     "fresh": true
+     "fresh": false
     }
    ],
    "sell": [],
    "watch": [],
-   "rs": 3.7,
+   "rs": 3.6,
    "rs_rank": 6
   },
   {
@@ -958,7 +958,7 @@
    "watch": [
     "MACD 低位金叉初期·第2天"
    ],
-   "rs": 2.8,
+   "rs": 2.7,
    "rs_rank": 10
   },
   {
@@ -1016,7 +1016,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 5.5,
+   "rs": 5.4,
    "rs_rank": 5
   },
   {
@@ -1077,7 +1077,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -2.4,
+   "rs": -2.5,
    "rs_rank": 24
   },
   {
@@ -1138,7 +1138,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 1.0,
+   "rs": 0.9,
    "rs_rank": 13
   },
   {
@@ -1196,7 +1196,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -7.0,
+   "rs": -7.1,
    "rs_rank": 27
   },
   {
@@ -1254,7 +1254,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 8.6,
+   "rs": 8.5,
    "rs_rank": 1
   },
   {
@@ -1262,14 +1262,14 @@
    "name": "沪深300ETF",
    "cat": "宽基",
    "flags": [],
-   "source": "eastmoney",
+   "source": "tencent",
    "date": "2026-12-31",
-   "listed": "2012-05",
-   "bars": 3549,
-   "close": 4.067,
-   "chg": 0.87,
-   "amount_yi": 206.3,
-   "rsi": 51.5,
+   "listed": "2024-05",
+   "bars": 641,
+   "close": 4.07,
+   "chg": 0.94,
+   "amount_yi": 206.9,
+   "rsi": 51.9,
    "rsi_prev": 45.7,
    "ma_dirs": [
     true,
@@ -1291,23 +1291,23 @@
     "mid_golden": false,
     "momentum": "动能增强"
    },
-   "dif": -0.025,
-   "dea": -0.0275,
+   "dif": -0.0248,
+   "dea": -0.0274,
    "pattern": "空头排列",
    "above_year": false,
-   "dd_ath": -26.2,
-   "ath_date": "2021-02",
+   "dd_ath": -20.1,
+   "ath_date": "2026-06",
    "dd_60": -7.7,
    "ma_fast": [
-    4.029,
-    4.007,
-    4.006
+    4.03,
+    4.008,
+    4.007
    ],
    "bias": 0.5,
    "atr_pct": 1.2,
    "high_vol": false,
-   "vol20": 9.4,
-   "ret_rs": -1.5,
+   "vol20": 9.5,
+   "ret_rs": -1.4,
    "chandelier": 4.022,
    "buy": [],
    "sell": [],
@@ -1315,7 +1315,7 @@
     "MACD 低位金叉初期·第1天"
    ],
    "rs": 0.0,
-   "rs_rank": 19
+   "rs_rank": 17
   },
   {
    "code": "513500",
@@ -1375,7 +1375,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 0.0,
+   "rs": -0.1,
    "rs_rank": 20
   },
   {
@@ -1436,7 +1436,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 0.5,
+   "rs": 0.4,
    "rs_rank": 14
   },
   {
@@ -1497,7 +1497,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 6.0,
+   "rs": 5.9,
    "rs_rank": 3
   },
   {
@@ -1585,7 +1585,7 @@
    ],
    "sell": [],
    "watch": [],
-   "rs": -8.6,
+   "rs": -8.7,
    "rs_rank": 28
   },
   {
@@ -1643,7 +1643,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 3.2,
+   "rs": 3.1,
    "rs_rank": 9
   },
   {
@@ -1701,8 +1701,8 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 0.2,
-   "rs_rank": 17
+   "rs": 0.1,
+   "rs_rank": 16
   },
   {
    "code": "159611",
@@ -1759,7 +1759,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -0.3,
+   "rs": -0.4,
    "rs_rank": 21
   },
   {
@@ -1820,7 +1820,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": 3.4,
+   "rs": 3.3,
    "rs_rank": 8
   },
   {
@@ -1878,7 +1878,7 @@
    "buy": [],
    "sell": [],
    "watch": [],
-   "rs": -6.7,
+   "rs": -6.8,
    "rs_rank": 26
   }
  ]
